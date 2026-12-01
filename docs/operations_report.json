@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T02:37:38.655137+00:00",
-  "analysis_generated_at": "2026-12-01T02:37:20.275907+00:00",
+  "generated_at": "2026-12-01T22:51:25.871700+00:00",
+  "analysis_generated_at": "2026-12-01T22:51:14.732567+00:00",
   "pipeline_version": "validated_identity_v2",
   "verified_value": false,
   "hypothetical_roi": null,
@@ -23,82 +23,76 @@
   },
   "settlement": {
     "schema_version": 2,
-    "generated_at": "2026-12-01T02:37:20.275907+00:00",
-    "forecasts": 2650,
-    "unique_fixtures": 330,
+    "generated_at": "2026-12-01T22:51:14.732567+00:00",
+    "forecasts": 2675,
+    "unique_fixtures": 335,
     "counts": {
       "blocked_creation_evidence": 25,
       "settled_with_evidence": 663,
       "settled_result_conflict": 2,
-      "awaiting_statistics": 40,
-      "awaiting_result": 85,
+      "awaiting_result": 65,
       "awaiting_kickoff_evidence": 5,
-      "upcoming": 1175,
-      "blocked_kickoff_conflict": 655
+      "upcoming": 1195,
+      "blocked_kickoff_conflict": 720
     },
     "by_pipeline_version": {
       "legacy_unversioned": {
         "blocked_creation_evidence": 25,
-        "settled_with_evidence": 633,
+        "settled_with_evidence": 663,
         "settled_result_conflict": 2,
-        "awaiting_statistics": 20,
-        "awaiting_result": 40,
+        "awaiting_result": 30,
         "awaiting_kickoff_evidence": 5,
         "upcoming": 275
       },
       "validated_identity_v2": {
-        "blocked_kickoff_conflict": 655,
-        "upcoming": 900,
-        "awaiting_result": 45,
-        "awaiting_statistics": 20,
-        "settled_with_evidence": 30
+        "blocked_kickoff_conflict": 720,
+        "upcoming": 920,
+        "awaiting_result": 35
       }
     },
-    "settled_records": 1031,
+    "settled_records": 1061,
     "by_market": {
       "corners": {
         "blocked_creation_evidence": 5,
-        "settled_with_evidence": 141,
-        "awaiting_result": 17,
+        "settled_with_evidence": 133,
+        "awaiting_result": 13,
         "awaiting_kickoff_evidence": 1,
-        "upcoming": 235,
-        "blocked_kickoff_conflict": 131
+        "upcoming": 239,
+        "blocked_kickoff_conflict": 144
       },
       "fouls": {
         "blocked_creation_evidence": 5,
-        "settled_with_evidence": 121,
-        "awaiting_statistics": 20,
-        "awaiting_result": 17,
+        "settled_with_evidence": 133,
+        "awaiting_result": 13,
         "awaiting_kickoff_evidence": 1,
-        "upcoming": 235,
-        "blocked_kickoff_conflict": 131
+        "upcoming": 239,
+        "blocked_kickoff_conflict": 144
       },
       "goals": {
         "blocked_creation_evidence": 5,
-        "settled_with_evidence": 140,
+        "settled_with_evidence": 132,
         "settled_result_conflict": 1,
-        "awaiting_result": 17,
+        "awaiting_result": 13,
         "awaiting_kickoff_evidence": 1,
-        "upcoming": 235,
-        "blocked_kickoff_conflict": 131
+        "upcoming": 239,
+        "blocked_kickoff_conflict": 144
       },
       "h2h": {
         "blocked_creation_evidence": 5,
-        "settled_with_evidence": 140,
+        "settled_with_evidence": 132,
         "settled_result_conflict": 1,
-        "awaiting_result": 17,
+        "awaiting_result": 13,
         "awaiting_kickoff_evidence": 1,
-        "upcoming": 235,
-        "blocked_kickoff_conflict": 131
+        "upcoming": 239,
+        "blocked_kickoff_conflict": 144
       },
       "yellow": {
         "blocked_creation_evidence": 5,
-        "settled_with_evidence": 121,
-        "awaiting_statistics": 20,
-        "awaiting_result": 17,
+        "settled_with_evidence": 133,
+        "awaiting_result": 13,
         "awaiting_kickoff_evidence": 1,
-        "upcoming": 235,
-        "blocked_kickoff_conflict": 131
+        "upcoming": 239,
+        "blocked_kickoff_conflict": 144
       }
     },
     "by_league": {
@@ -112,9 +106,9 @@
       "La Liga": {
         "blocked_creation_evidence": 5,
         "settled_with_evidence": 115,
-        "awaiting_result": 65,
-        "upcoming": 275,
-        "blocked_kickoff_conflict": 145
+        "awaiting_result": 60,
+        "upcoming": 300,
+        "blocked_kickoff_conflict": 150
       },
       "Ligue 1": {
         "blocked_creation_evidence": 5,
@@ -124,22 +118,21 @@
       },
       "Premier League": {
         "blocked_creation_evidence": 5,
-        "settled_with_evidence": 155,
-        "awaiting_statistics": 40,
+        "settled_with_evidence": 145,
         "awaiting_kickoff_evidence": 5,
-        "upcoming": 395,
-        "blocked_kickoff_conflict": 100
+        "upcoming": 390,
+        "blocked_kickoff_conflict": 150,
+        "awaiting_result": 5
       },
       "Serie A": {
         "blocked_creation_evidence": 5,
-        "settled_with_evidence": 135,
-        "awaiting_result": 20,
+        "settled_with_evidence": 145,
         "upcoming": 190,
-        "blocked_kickoff_conflict": 140
+        "blocked_kickoff_conflict": 150
       }
     },
     "overdue_after_hours": 48,
-    "overdue_forecasts": 46,
+    "overdue_forecasts": 30,
     "ready_but_unsettled": 0,
     "result_conflicts_quarantined": 0,
     "samples": [
