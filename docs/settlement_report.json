@@ -1,37 +1,37 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T10:10:27.848725+00:00",
-  "forecasts": 2765,
-  "unique_fixtures": 353,
+  "generated_at": "2026-12-04T01:14:00.270231+00:00",
+  "forecasts": 2870,
+  "unique_fixtures": 374,
   "counts": {
     "blocked_creation_evidence": 25,
-    "settled_with_evidence": 669,
+    "settled_with_evidence": 712,
     "settled_result_conflict": 2,
-    "awaiting_result": 145,
-    "awaiting_statistics": 9,
-    "awaiting_kickoff_evidence": 5,
-    "upcoming": 1190,
-    "blocked_kickoff_conflict": 720
+    "awaiting_result": 60,
+    "awaiting_statistics": 6,
+    "awaiting_kickoff_evidence": 15,
+    "upcoming": 1275,
+    "blocked_kickoff_conflict": 775
   },
   "by_pipeline_version": {
     "legacy_unversioned": {
       "blocked_creation_evidence": 25,
-      "settled_with_evidence": 665,
+      "settled_with_evidence": 710,
       "settled_result_conflict": 2,
-      "awaiting_result": 70,
+      "awaiting_result": 30,
       "awaiting_statistics": 3,
-      "awaiting_kickoff_evidence": 5,
-      "upcoming": 230
+      "awaiting_kickoff_evidence": 15,
+      "upcoming": 215
     },
     "validated_identity_v2": {
-      "blocked_kickoff_conflict": 720,
-      "upcoming": 960,
-      "awaiting_result": 75,
-      "awaiting_statistics": 6,
-      "settled_with_evidence": 4
+      "blocked_kickoff_conflict": 775,
+      "upcoming": 1060,
+      "awaiting_result": 30,
+      "awaiting_statistics": 3,
+      "settled_with_evidence": 2
     }
   },
-  "settled_records": 1067,
+  "settled_records": 1114,
   "excluded_settled_ids": [
     "0060a3b647588df737a0d08fec4128c14795d2f23fd3f1c3212ec7155920a557",
     "00f8d57c88ddbf540d884e568890b83de5240c8bff5432c7af1745537c9448ef",
@@ -46,6 +46,7 @@
     "06b53e9db18ac88bc5cbfaac8cb044a89e0ea126f70d873b7f5d62b378635535",
     "07197f7677dc6bf21ae0934f1146dac7c2f0f01a1736eec44dd4477b9a9127a3",
     "07aa36a8ac837db55e9eb1a2b1c19e98575e8ea91ab51ef44ca3db4699da779c",
+    "09451a925ee4677cdbd1843697101077011ef6bee7e09035a3808500563007fd",
     "0a553727c907ad552707e880976568f6b6aad07c96e7fa803ff79fc7b8ced0dc",
     "0c55477f7be82d97443780766c19acf9ba09ad703a4ba6cb3767741cc95024d6",
     "0c76a55c282b2ff14c8ef7545ab7263cf10b4b9b76b7aa5236fc1dc8b6579b9d",
@@ -230,6 +231,7 @@
     "7597a31c02cf4d093f19667e11dc78f9826b4fd4340d1c38580b66574f400c60",
     "75a09463f168645099c9c805b07f07ac899546c83f56cb2c638a92dc6ec5c744",
     "771677b069727ba247e37f9a09e7da384352d02e42e0eed591d0c17e7b85d4ac",
+    "7793bb8bc5d5602983c99e5690fa741d0ca5469bf20d7dae08e2acbc512ab87e",
     "77e6871fc2c8a0d71bc1eb956d7b3a4d1525d21a5101b8beaa5e021039b06458",
     "791ee9f616e3145f61f1bcc38673870264caf0ee6e69f0ea9c4b45a15b0094fa",
     "7a809636c75fdf922ed1567a33abc935bf22b0ba17b81e2d2d545f9177940e88",
@@ -295,10 +297,12 @@
     "a4b6d64399a48d647f58e0438c90ec5538249319c65a12cf7fa89a5d804155dd",
     "a4ca20a5d91267746a2abe16f74e9f0b0b7cd2f4e58b2b2e5cd7bbd8990ca503",
     "a5dcd381656a789c6390c2d7188bf5515968655ee848c6e5fa1172ff9618b36b",
+    "a7a6ba3f428a021dd32bcb86abaae2cbef62c5462d8c8ff9f2cd0d1e304216a5",
     "a7de094dc6e12d1c3b333ddd28f80115b84ca1950c4f324f79a95b01d731d36d",
     "a85478b01ea2be8783950fd9803d6ab148450c92834d122d76fd0cc6fe1f6182",
     "a87241f6fe70288684ee78b8228130e2e6a9122eaf6db5ae98fa9651e33912f8",
     "a8a4d1238614541c34a171cc956daaf901ec2386b33107feff28b8ac29845068",
+    "a9d59af042939f899351bb9129eb768294857f762f6784c731a71fe763d6b1d5",
     "aaa5628547ae869608868cec29ae9570e5b04a821e5c1595a7c936867e9b4242",
     "ad4eafc87fe1112c5ddd5a6c99854fbedbe0aa60a9a112c5b8c39d77425727d9",
     "ad5dfff1d5ecc60582922cd04b4aaab733eb8d7c1cc6f146c85478eb36499ea6",
@@ -435,48 +439,48 @@
   "by_market": {
     "corners": {
       "blocked_creation_evidence": 5,
-      "settled_with_evidence": 133,
-      "awaiting_result": 29,
-      "awaiting_statistics": 3,
-      "awaiting_kickoff_evidence": 1,
-      "upcoming": 238,
-      "blocked_kickoff_conflict": 144
+      "settled_with_evidence": 142,
+      "awaiting_result": 12,
+      "awaiting_statistics": 2,
+      "awaiting_kickoff_evidence": 3,
+      "upcoming": 255,
+      "blocked_kickoff_conflict": 155
     },
     "fouls": {
       "blocked_creation_evidence": 5,
-      "settled_with_evidence": 133,
-      "awaiting_result": 29,
-      "awaiting_statistics": 3,
-      "awaiting_kickoff_evidence": 1,
-      "upcoming": 238,
-      "blocked_kickoff_conflict": 144
+      "settled_with_evidence": 142,
+      "awaiting_result": 12,
+      "awaiting_statistics": 2,
+      "awaiting_kickoff_evidence": 3,
+      "upcoming": 255,
+      "blocked_kickoff_conflict": 155
     },
     "goals": {
       "blocked_creation_evidence": 5,
-      "settled_with_evidence": 135,
+      "settled_with_evidence": 143,
       "settled_result_conflict": 1,
-      "awaiting_result": 29,
-      "awaiting_kickoff_evidence": 1,
-      "upcoming": 238,
-      "blocked_kickoff_conflict": 144
+      "awaiting_result": 12,
+      "awaiting_kickoff_evidence": 3,
+      "upcoming": 255,
+      "blocked_kickoff_conflict": 155
     },
     "h2h": {
       "blocked_creation_evidence": 5,
-      "settled_with_evidence": 135,
+      "settled_with_evidence": 143,
       "settled_result_conflict": 1,
-      "awaiting_result": 29,
-      "awaiting_kickoff_evidence": 1,
-      "upcoming": 238,
-      "blocked_kickoff_conflict": 144
+      "awaiting_result": 12,
+      "awaiting_kickoff_evidence": 3,
+      "upcoming": 255,
+      "blocked_kickoff_conflict": 155
     },
     "yellow": {
       "blocked_creation_evidence": 5,
-      "settled_with_evidence": 133,
-      "awaiting_result": 29,
-      "awaiting_statistics": 3,
-      "awaiting_kickoff_evidence": 1,
-      "upcoming": 238,
-      "blocked_kickoff_conflict": 144
+      "settled_with_evidence": 142,
+      "awaiting_result": 12,
+      "awaiting_statistics": 2,
+      "awaiting_kickoff_evidence": 3,
+      "upcoming": 255,
+      "blocked_kickoff_conflict": 155
     }
   },
   "by_league": {
@@ -484,36 +488,36 @@
       "blocked_creation_evidence": 5,
       "settled_with_evidence": 128,
       "settled_result_conflict": 2,
-      "upcoming": 180,
+      "awaiting_kickoff_evidence": 5,
+      "upcoming": 175,
       "blocked_kickoff_conflict": 135
     },
     "La Liga": {
       "blocked_creation_evidence": 5,
-      "settled_with_evidence": 117,
-      "awaiting_result": 65,
-      "upcoming": 290,
-      "blocked_kickoff_conflict": 150,
-      "awaiting_statistics": 3
+      "settled_with_evidence": 115,
+      "awaiting_result": 60,
+      "upcoming": 340,
+      "blocked_kickoff_conflict": 160
     },
     "Ligue 1": {
       "blocked_creation_evidence": 5,
       "settled_with_evidence": 130,
-      "upcoming": 160,
+      "awaiting_kickoff_evidence": 5,
+      "upcoming": 175,
       "blocked_kickoff_conflict": 135
     },
     "Premier League": {
       "blocked_creation_evidence": 5,
-      "settled_with_evidence": 149,
+      "settled_with_evidence": 194,
       "awaiting_statistics": 6,
-      "awaiting_result": 80,
-      "awaiting_kickoff_evidence": 5,
-      "upcoming": 345,
-      "blocked_kickoff_conflict": 150
+      "upcoming": 350,
+      "blocked_kickoff_conflict": 195
     },
     "Serie A": {
       "blocked_creation_evidence": 5,
       "settled_with_evidence": 145,
-      "upcoming": 215,
+      "awaiting_kickoff_evidence": 5,
+      "upcoming": 235,
       "blocked_kickoff_conflict": 150
     }
   },
