@@ -63579,7 +63579,7 @@
     "home": "Rayo Vallecano",
     "away": "Athletic Club",
     "created_at": "2026-11-09T06:52:29.424438+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-09T19:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -63588,7 +63588,31 @@
     "line": 2.5,
     "p_over": 0.5003,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-09"
+    "historical_cutoff_exclusive": "2026-12-09",
+    "actual_total": 5.0,
+    "actual_over": 1,
+    "settled_at": "2026-12-10T23:25:04.492860+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-10T23:25:04.492860+00:00",
+      "actual_home": 0.0,
+      "actual_away": 5.0,
+      "result_sha256": "d6bffaca13019386bee0b9cf83179b400b6bd6abfd2dbc0a7f423db18e63b583",
+      "source_kickoff_utc": "2026-12-09T19:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "La Liga",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "ea5754597a53893266553f55b6b19aa22af664b8504628350d0c0451537ba73e",
+          "fetched_at": "2026-12-10T23:25:01.724023+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "La Liga",
@@ -63613,7 +63637,7 @@
     "home": "Rayo Vallecano",
     "away": "Athletic Club",
     "created_at": "2026-11-09T06:52:29.424438+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-09T19:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -63625,7 +63649,30 @@
       "away": 0.26961
     },
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-09"
+    "historical_cutoff_exclusive": "2026-12-09",
+    "actual_outcome": "away",
+    "settled_at": "2026-12-10T23:25:04.492860+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-10T23:25:04.492860+00:00",
+      "actual_home": 0.0,
+      "actual_away": 5.0,
+      "result_sha256": "158f87bfd2b1fb7e39f18a68ca454c91cf16dd64d8ffe89c1ddcc6034ed973e7",
+      "source_kickoff_utc": "2026-12-09T19:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "La Liga",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "ea5754597a53893266553f55b6b19aa22af664b8504628350d0c0451537ba73e",
+          "fetched_at": "2026-12-10T23:25:01.724023+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Bundesliga",
