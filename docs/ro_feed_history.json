@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "PropLine",
-  "generated_at": "2026-12-18T05:38:06.267147+00:00",
+  "generated_at": "2026-12-18T13:15:50.360890+00:00",
   "retention_days": 90,
   "max_records": 512,
   "records": [
@@ -4955,6 +4955,133 @@
               "rejections": {
                 "stale_market_timestamp": 9
               }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-12-18T13:15:50.164106+00:00",
+      "day_ro": "2026-12-18",
+      "max_quote_age_seconds": 120,
+      "authenticated_requests": 5,
+      "leagues": [
+        {
+          "league": "Premier League",
+          "status": "incomplete_quote_validation",
+          "received_at": "2026-12-18T13:15:48.867108+00:00",
+          "delivery_filter_seconds": 120,
+          "error": null,
+          "books": {
+            "superbet_ro": {
+              "received": 0,
+              "complete": 0,
+              "matched": 0,
+              "rejections": {}
+            },
+            "netbet_ro": {
+              "received": 23,
+              "complete": 9,
+              "matched": 9,
+              "rejections": {
+                "stale_market_timestamp": 14
+              }
+            }
+          }
+        },
+        {
+          "league": "La Liga",
+          "status": "incomplete_quote_validation",
+          "received_at": "2026-12-18T13:15:49.168396+00:00",
+          "delivery_filter_seconds": 120,
+          "error": null,
+          "books": {
+            "superbet_ro": {
+              "received": 10,
+              "complete": 0,
+              "matched": 0,
+              "rejections": {
+                "stale_market_timestamp": 10
+              }
+            },
+            "netbet_ro": {
+              "received": 16,
+              "complete": 13,
+              "matched": 13,
+              "rejections": {
+                "unsupported_selection_identity": 3
+              }
+            }
+          }
+        },
+        {
+          "league": "Serie A",
+          "status": "incomplete_quote_validation",
+          "received_at": "2026-12-18T13:15:49.648099+00:00",
+          "delivery_filter_seconds": 120,
+          "error": null,
+          "books": {
+            "superbet_ro": {
+              "received": 10,
+              "complete": 0,
+              "matched": 0,
+              "rejections": {
+                "stale_market_timestamp": 10
+              }
+            },
+            "netbet_ro": {
+              "received": 20,
+              "complete": 20,
+              "matched": 20,
+              "rejections": {}
+            }
+          }
+        },
+        {
+          "league": "Bundesliga",
+          "status": "diagnostic_only",
+          "received_at": "2026-12-18T13:15:49.926653+00:00",
+          "delivery_filter_seconds": 120,
+          "error": null,
+          "books": {
+            "superbet_ro": {
+              "received": 9,
+              "complete": 6,
+              "matched": 2,
+              "rejections": {
+                "fixture_identity_or_kickoff_not_matched": 4,
+                "unsupported_selection_identity": 3
+              }
+            },
+            "netbet_ro": {
+              "received": 15,
+              "complete": 6,
+              "matched": 5,
+              "rejections": {
+                "fixture_identity_or_kickoff_not_matched": 1,
+                "unsupported_selection_identity": 9
+              }
+            }
+          }
+        },
+        {
+          "league": "Ligue 1",
+          "status": "incomplete_quote_validation",
+          "received_at": "2026-12-18T13:15:50.162320+00:00",
+          "delivery_filter_seconds": 120,
+          "error": null,
+          "books": {
+            "superbet_ro": {
+              "received": 0,
+              "complete": 0,
+              "matched": 0,
+              "rejections": {}
+            },
+            "netbet_ro": {
+              "received": 0,
+              "complete": 0,
+              "matched": 0,
+              "rejections": {}
             }
           }
         }
