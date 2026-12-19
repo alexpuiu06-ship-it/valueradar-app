@@ -3,53 +3,53 @@
   "note": "Historical snapshots; refreshing this audit does not refresh the quotes.",
   "status": "diagnostic_only_no_verified_value",
   "reason_counts": {
-    "unverified_model_and_unverified_ro_prices": 39,
-    "model_sample_insufficient": 4,
-    "model_market_disagreement": 30
+    "unverified_model_and_unverified_ro_prices": 35,
+    "model_market_disagreement": 30,
+    "model_sample_insufficient": 3
   },
-  "data_timestamp": "2026-12-19T14:04:26.450754+00:00",
-  "market_events_evaluated": 73,
+  "data_timestamp": "2026-12-19T19:47:50.894245+00:00",
+  "market_events_evaluated": 68,
   "large_model_disagreements": 30,
   "largest_disagreements": [
     {
+      "match": "La Liga CA Osasuna — Villarreal CF",
+      "gap_pp": 14.7
+    },
+    {
+      "match": "La Liga FC Barcelona — Real Sociedad",
+      "gap_pp": 23.2
+    },
+    {
+      "match": "La Liga Rayo Vallecano — Málaga CF",
+      "gap_pp": 10.3
+    },
+    {
+      "match": "La Liga Celta — Atlético de Madrid",
+      "gap_pp": 11.9
+    },
+    {
+      "match": "La Liga RC Deportivo — Real Madrid",
+      "gap_pp": 33.4
+    },
+    {
+      "match": "La Liga Rayo Vallecano — Atlético de Madrid",
+      "gap_pp": 15.5
+    },
+    {
+      "match": "La Liga RCD Espanyol de Barcelona — FC Barcelona",
+      "gap_pp": 24.0
+    },
+    {
+      "match": "La Liga Real Madrid — Getafe CF",
+      "gap_pp": 24.2
+    },
+    {
+      "match": "Serie A Roma — Frosinone",
+      "gap_pp": 10.0
+    },
+    {
       "match": "Serie A Monza — Milan",
       "gap_pp": 16.9
-    },
-    {
-      "match": "Serie A Internazionale — Sassuolo",
-      "gap_pp": 20.3
-    },
-    {
-      "match": "Serie A Como — Lecce",
-      "gap_pp": 20.7
-    },
-    {
-      "match": "Serie A Parma — Napoli",
-      "gap_pp": 25.0
-    },
-    {
-      "match": "Serie A Bologna — Juventus",
-      "gap_pp": 10.6
-    },
-    {
-      "match": "Bundesliga 1. FC Köln — SC Freiburg",
-      "gap_pp": 15.3
-    },
-    {
-      "match": "Bundesliga SC Paderborn 07 — RB Leipzig",
-      "gap_pp": 27.0
-    },
-    {
-      "match": "Bundesliga Borussia Mönchengladbach — FC Bayern München",
-      "gap_pp": 27.9
-    },
-    {
-      "match": "Ligue 1 Toulouse FC — Angers SCO",
-      "gap_pp": 14.0
-    },
-    {
-      "match": "Ligue 1 ESTAC Troyes — Stade Rennais FC",
-      "gap_pp": 14.7
     }
   ],
   "items": [
@@ -60,51 +60,20 @@
       "away": "Real Madrid",
       "books": 19,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.200473+00:00",
+      "observed_at": "2026-12-19T19:47:50.579738+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 33.6,
-      "max_cross_book_spread_pp": 3.2,
+      "max_model_consensus_gap_pp": 33.4,
+      "max_cross_book_spread_pp": 4.7,
       "model_probabilities": {
         "home": 0.3116,
         "draw": 0.24873,
         "away": 0.43967
       },
       "market_consensus_no_vig": {
-        "home": 0.0864,
-        "draw": 0.13811,
-        "away": 0.77549
-      },
-      "reason": "model_market_disagreement",
-      "verified_value": false,
-      "value_blockers": [
-        "romanian_operator_feed_not_verified",
-        "market_line_and_settlement_not_verified",
-        "model_calibration_not_prospectively_validated",
-        "positive_edge_after_uncertainty_not_demonstrated"
-      ]
-    },
-    {
-      "league": "Premier League",
-      "date": "2026-12-19",
-      "home": "Man City",
-      "away": "Hull",
-      "books": 20,
-      "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.115352+00:00",
-      "historical_snapshot_only": true,
-      "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 31.2,
-      "max_cross_book_spread_pp": 2.6,
-      "model_probabilities": {
-        "home": 0.47153,
-        "draw": 0.24377,
-        "away": 0.2847
-      },
-      "market_consensus_no_vig": {
-        "home": 0.7834,
-        "draw": 0.13319,
-        "away": 0.08341
+        "home": 0.0877,
+        "draw": 0.13858,
+        "away": 0.77371
       },
       "reason": "model_market_disagreement",
       "verified_value": false,
@@ -120,22 +89,53 @@
       "date": "2026-12-26",
       "home": "Hull",
       "away": "Liverpool",
-      "books": 16,
+      "books": 20,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.115352+00:00",
+      "observed_at": "2026-12-19T19:47:50.498972+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 29.1,
-      "max_cross_book_spread_pp": 2.1,
+      "max_model_consensus_gap_pp": 28.8,
+      "max_cross_book_spread_pp": 2.6,
       "model_probabilities": {
         "home": 0.44154,
         "draw": 0.25251,
         "away": 0.30595
       },
       "market_consensus_no_vig": {
-        "home": 0.18534,
-        "draw": 0.21795,
-        "away": 0.59671
+        "home": 0.18638,
+        "draw": 0.22007,
+        "away": 0.59356
+      },
+      "reason": "model_market_disagreement",
+      "verified_value": false,
+      "value_blockers": [
+        "romanian_operator_feed_not_verified",
+        "market_line_and_settlement_not_verified",
+        "model_calibration_not_prospectively_validated",
+        "positive_edge_after_uncertainty_not_demonstrated"
+      ]
+    },
+    {
+      "league": "Bundesliga",
+      "date": "2027-01-09",
+      "home": "SC Paderborn 07",
+      "away": "RB Leipzig",
+      "books": 12,
+      "bookmaker_independence_verified": false,
+      "observed_at": "2026-12-19T19:47:50.763736+00:00",
+      "historical_snapshot_only": true,
+      "source_timestamps_complete": true,
+      "max_model_consensus_gap_pp": 28.5,
+      "max_cross_book_spread_pp": 2.6,
+      "model_probabilities": {
+        "home": 0.49186,
+        "draw": 0.21393,
+        "away": 0.29421
+      },
+      "market_consensus_no_vig": {
+        "home": 0.21741,
+        "draw": 0.20346,
+        "away": 0.57912
       },
       "reason": "model_market_disagreement",
       "verified_value": false,
@@ -153,51 +153,20 @@
       "away": "FC Bayern München",
       "books": 8,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.401230+00:00",
+      "observed_at": "2026-12-19T19:47:50.763736+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 27.9,
-      "max_cross_book_spread_pp": 3.9,
+      "max_model_consensus_gap_pp": 28.1,
+      "max_cross_book_spread_pp": 2.7,
       "model_probabilities": {
         "home": 0.3421,
         "draw": 0.23075,
         "away": 0.42715
       },
       "market_consensus_no_vig": {
-        "home": 0.13447,
-        "draw": 0.1596,
-        "away": 0.70593
-      },
-      "reason": "model_market_disagreement",
-      "verified_value": false,
-      "value_blockers": [
-        "romanian_operator_feed_not_verified",
-        "market_line_and_settlement_not_verified",
-        "model_calibration_not_prospectively_validated",
-        "positive_edge_after_uncertainty_not_demonstrated"
-      ]
-    },
-    {
-      "league": "Bundesliga",
-      "date": "2027-01-09",
-      "home": "SC Paderborn 07",
-      "away": "RB Leipzig",
-      "books": 11,
-      "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.401230+00:00",
-      "historical_snapshot_only": true,
-      "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 27.0,
-      "max_cross_book_spread_pp": 1.5,
-      "model_probabilities": {
-        "home": 0.49186,
-        "draw": 0.21393,
-        "away": 0.29421
-      },
-      "market_consensus_no_vig": {
-        "home": 0.22716,
-        "draw": 0.20864,
-        "away": 0.5642
+        "home": 0.13312,
+        "draw": 0.15829,
+        "away": 0.7086
       },
       "reason": "model_market_disagreement",
       "verified_value": false,
@@ -215,7 +184,7 @@
       "away": "Napoli",
       "books": 11,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.308758+00:00",
+      "observed_at": "2026-12-19T19:47:50.684162+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
       "max_model_consensus_gap_pp": 25.0,
@@ -241,25 +210,25 @@
     },
     {
       "league": "La Liga",
-      "date": "2027-01-02",
-      "home": "RCD Espanyol de Barcelona",
-      "away": "FC Barcelona",
-      "books": 12,
+      "date": "2027-01-03",
+      "home": "Real Madrid",
+      "away": "Getafe CF",
+      "books": 15,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.200473+00:00",
+      "observed_at": "2026-12-19T19:47:50.579738+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 24.6,
-      "max_cross_book_spread_pp": 4.3,
+      "max_model_consensus_gap_pp": 24.2,
+      "max_cross_book_spread_pp": 3.8,
       "model_probabilities": {
-        "home": 0.27336,
-        "draw": 0.24019,
-        "away": 0.48645
+        "home": 0.61461,
+        "draw": 0.21998,
+        "away": 0.16541
       },
       "market_consensus_no_vig": {
-        "home": 0.11267,
-        "draw": 0.15448,
-        "away": 0.73285
+        "home": 0.85664,
+        "draw": 0.09829,
+        "away": 0.04507
       },
       "reason": "model_market_disagreement",
       "verified_value": false,
@@ -272,56 +241,25 @@
     },
     {
       "league": "La Liga",
-      "date": "2027-01-03",
-      "home": "Real Madrid",
-      "away": "Getafe CF",
-      "books": 15,
+      "date": "2027-01-02",
+      "home": "RCD Espanyol de Barcelona",
+      "away": "FC Barcelona",
+      "books": 14,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.200473+00:00",
+      "observed_at": "2026-12-19T19:47:50.579738+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
       "max_model_consensus_gap_pp": 24.0,
       "max_cross_book_spread_pp": 5.0,
       "model_probabilities": {
-        "home": 0.61461,
-        "draw": 0.21998,
-        "away": 0.16541
+        "home": 0.27336,
+        "draw": 0.24019,
+        "away": 0.48645
       },
       "market_consensus_no_vig": {
-        "home": 0.85474,
-        "draw": 0.09897,
-        "away": 0.04629
-      },
-      "reason": "model_market_disagreement",
-      "verified_value": false,
-      "value_blockers": [
-        "romanian_operator_feed_not_verified",
-        "market_line_and_settlement_not_verified",
-        "model_calibration_not_prospectively_validated",
-        "positive_edge_after_uncertainty_not_demonstrated"
-      ]
-    },
-    {
-      "league": "Premier League",
-      "date": "2026-12-27",
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "books": 16,
-      "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.115352+00:00",
-      "historical_snapshot_only": true,
-      "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 23.1,
-      "max_cross_book_spread_pp": 2.5,
-      "model_probabilities": {
-        "home": 0.32295,
-        "draw": 0.2562,
-        "away": 0.42085
-      },
-      "market_consensus_no_vig": {
-        "home": 0.14479,
-        "draw": 0.20341,
-        "away": 0.6518
+        "home": 0.11519,
+        "draw": 0.15867,
+        "away": 0.72614
       },
       "reason": "model_market_disagreement",
       "verified_value": false,
@@ -339,20 +277,51 @@
       "away": "Real Sociedad",
       "books": 20,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.200473+00:00",
+      "observed_at": "2026-12-19T19:47:50.579738+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 22.7,
-      "max_cross_book_spread_pp": 5.4,
+      "max_model_consensus_gap_pp": 23.2,
+      "max_cross_book_spread_pp": 4.9,
       "model_probabilities": {
         "home": 0.59857,
         "draw": 0.19803,
         "away": 0.2034
       },
       "market_consensus_no_vig": {
-        "home": 0.82536,
-        "draw": 0.10337,
-        "away": 0.07127
+        "home": 0.83087,
+        "draw": 0.10275,
+        "away": 0.06638
+      },
+      "reason": "model_market_disagreement",
+      "verified_value": false,
+      "value_blockers": [
+        "romanian_operator_feed_not_verified",
+        "market_line_and_settlement_not_verified",
+        "model_calibration_not_prospectively_validated",
+        "positive_edge_after_uncertainty_not_demonstrated"
+      ]
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-27",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "books": 19,
+      "bookmaker_independence_verified": false,
+      "observed_at": "2026-12-19T19:47:50.498972+00:00",
+      "historical_snapshot_only": true,
+      "source_timestamps_complete": true,
+      "max_model_consensus_gap_pp": 23.0,
+      "max_cross_book_spread_pp": 2.8,
+      "model_probabilities": {
+        "home": 0.32295,
+        "draw": 0.2562,
+        "away": 0.42085
+      },
+      "market_consensus_no_vig": {
+        "home": 0.14506,
+        "draw": 0.20371,
+        "away": 0.65123
       },
       "reason": "model_market_disagreement",
       "verified_value": false,
@@ -370,10 +339,10 @@
       "away": "Lecce",
       "books": 11,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.308758+00:00",
+      "observed_at": "2026-12-19T19:47:50.684162+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 20.7,
+      "max_model_consensus_gap_pp": 20.8,
       "max_cross_book_spread_pp": 3.4,
       "model_probabilities": {
         "home": 0.52102,
@@ -381,9 +350,9 @@
         "away": 0.22719
       },
       "market_consensus_no_vig": {
-        "home": 0.72785,
-        "draw": 0.17057,
-        "away": 0.10158
+        "home": 0.72854,
+        "draw": 0.17014,
+        "away": 0.10132
       },
       "reason": "model_market_disagreement",
       "verified_value": false,
@@ -401,11 +370,11 @@
       "away": "Sassuolo",
       "books": 11,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.308758+00:00",
+      "observed_at": "2026-12-19T19:47:50.684162+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
       "max_model_consensus_gap_pp": 20.3,
-      "max_cross_book_spread_pp": 4.1,
+      "max_cross_book_spread_pp": 4.3,
       "model_probabilities": {
         "home": 0.5642,
         "draw": 0.21917,
@@ -432,20 +401,20 @@
       "away": "Havre Athletic Club",
       "books": 14,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.450754+00:00",
+      "observed_at": "2026-12-19T19:47:50.894245+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 18.5,
-      "max_cross_book_spread_pp": 3.4,
+      "max_model_consensus_gap_pp": 18.6,
+      "max_cross_book_spread_pp": 2.4,
       "model_probabilities": {
         "home": 0.50486,
         "draw": 0.23588,
         "away": 0.25926
       },
       "market_consensus_no_vig": {
-        "home": 0.69013,
-        "draw": 0.18609,
-        "away": 0.12378
+        "home": 0.69077,
+        "draw": 0.18577,
+        "away": 0.12346
       },
       "reason": "model_market_disagreement",
       "verified_value": false,
@@ -463,10 +432,10 @@
       "away": "Paris Saint-Germain",
       "books": 14,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.450754+00:00",
+      "observed_at": "2026-12-19T19:47:50.894245+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 17.7,
+      "max_model_consensus_gap_pp": 17.6,
       "max_cross_book_spread_pp": 3.0,
       "model_probabilities": {
         "home": 0.35528,
@@ -474,9 +443,9 @@
         "away": 0.39945
       },
       "market_consensus_no_vig": {
-        "home": 0.20923,
-        "draw": 0.21423,
-        "away": 0.57654
+        "home": 0.20946,
+        "draw": 0.21529,
+        "away": 0.57525
       },
       "reason": "model_market_disagreement",
       "verified_value": false,
@@ -492,53 +461,22 @@
       "date": "2026-12-27",
       "home": "Coventry",
       "away": "Chelsea",
-      "books": 16,
+      "books": 19,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.115352+00:00",
+      "observed_at": "2026-12-19T19:47:50.498972+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 17.7,
-      "max_cross_book_spread_pp": 3.6,
+      "max_model_consensus_gap_pp": 17.6,
+      "max_cross_book_spread_pp": 3.1,
       "model_probabilities": {
         "home": 0.39084,
         "draw": 0.2362,
         "away": 0.37296
       },
       "market_consensus_no_vig": {
-        "home": 0.22493,
-        "draw": 0.22461,
-        "away": 0.55046
-      },
-      "reason": "model_market_disagreement",
-      "verified_value": false,
-      "value_blockers": [
-        "romanian_operator_feed_not_verified",
-        "market_line_and_settlement_not_verified",
-        "model_calibration_not_prospectively_validated",
-        "positive_edge_after_uncertainty_not_demonstrated"
-      ]
-    },
-    {
-      "league": "Premier League",
-      "date": "2026-12-20",
-      "home": "Brighton",
-      "away": "Ipswich",
-      "books": 20,
-      "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.115352+00:00",
-      "historical_snapshot_only": true,
-      "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 17.4,
-      "max_cross_book_spread_pp": 3.2,
-      "model_probabilities": {
-        "home": 0.55089,
-        "draw": 0.22728,
-        "away": 0.22183
-      },
-      "market_consensus_no_vig": {
-        "home": 0.72469,
-        "draw": 0.16976,
-        "away": 0.10556
+        "home": 0.22477,
+        "draw": 0.22616,
+        "away": 0.54906
       },
       "reason": "model_market_disagreement",
       "verified_value": false,
@@ -556,7 +494,7 @@
       "away": "Milan",
       "books": 11,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.308758+00:00",
+      "observed_at": "2026-12-19T19:47:50.684162+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
       "max_model_consensus_gap_pp": 16.9,
@@ -582,56 +520,25 @@
     },
     {
       "league": "Premier League",
-      "date": "2026-12-19",
-      "home": "Bournemouth",
-      "away": "Coventry",
-      "books": 20,
+      "date": "2026-12-20",
+      "home": "Brighton",
+      "away": "Ipswich",
+      "books": 21,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.115352+00:00",
+      "observed_at": "2026-12-19T19:47:50.498972+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 15.6,
-      "max_cross_book_spread_pp": 3.3,
+      "max_model_consensus_gap_pp": 16.9,
+      "max_cross_book_spread_pp": 3.0,
       "model_probabilities": {
-        "home": 0.52131,
-        "draw": 0.24815,
-        "away": 0.23054
+        "home": 0.55089,
+        "draw": 0.22728,
+        "away": 0.22183
       },
       "market_consensus_no_vig": {
-        "home": 0.67691,
-        "draw": 0.19101,
-        "away": 0.13207
-      },
-      "reason": "model_market_disagreement",
-      "verified_value": false,
-      "value_blockers": [
-        "romanian_operator_feed_not_verified",
-        "market_line_and_settlement_not_verified",
-        "model_calibration_not_prospectively_validated",
-        "positive_edge_after_uncertainty_not_demonstrated"
-      ]
-    },
-    {
-      "league": "La Liga",
-      "date": "2027-01-02",
-      "home": "Rayo Vallecano",
-      "away": "Atlético de Madrid",
-      "books": 16,
-      "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.200473+00:00",
-      "historical_snapshot_only": true,
-      "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 15.5,
-      "max_cross_book_spread_pp": 2.6,
-      "model_probabilities": {
-        "home": 0.3639,
-        "draw": 0.25261,
-        "away": 0.38349
-      },
-      "market_consensus_no_vig": {
-        "home": 0.21765,
-        "draw": 0.24392,
-        "away": 0.53843
+        "home": 0.72031,
+        "draw": 0.17134,
+        "away": 0.10835
       },
       "reason": "model_market_disagreement",
       "verified_value": false,
@@ -647,22 +554,53 @@
       "date": "2027-01-09",
       "home": "1. FC Köln",
       "away": "SC Freiburg",
-      "books": 11,
+      "books": 12,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.401230+00:00",
+      "observed_at": "2026-12-19T19:47:50.763736+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 15.3,
-      "max_cross_book_spread_pp": 2.0,
+      "max_model_consensus_gap_pp": 15.8,
+      "max_cross_book_spread_pp": 1.5,
       "model_probabilities": {
         "home": 0.47353,
         "draw": 0.22724,
         "away": 0.29923
       },
       "market_consensus_no_vig": {
-        "home": 0.3208,
-        "draw": 0.26348,
-        "away": 0.41572
+        "home": 0.31514,
+        "draw": 0.26945,
+        "away": 0.41541
+      },
+      "reason": "model_market_disagreement",
+      "verified_value": false,
+      "value_blockers": [
+        "romanian_operator_feed_not_verified",
+        "market_line_and_settlement_not_verified",
+        "model_calibration_not_prospectively_validated",
+        "positive_edge_after_uncertainty_not_demonstrated"
+      ]
+    },
+    {
+      "league": "La Liga",
+      "date": "2027-01-02",
+      "home": "Rayo Vallecano",
+      "away": "Atlético de Madrid",
+      "books": 17,
+      "bookmaker_independence_verified": false,
+      "observed_at": "2026-12-19T19:47:50.579738+00:00",
+      "historical_snapshot_only": true,
+      "source_timestamps_complete": true,
+      "max_model_consensus_gap_pp": 15.5,
+      "max_cross_book_spread_pp": 2.6,
+      "model_probabilities": {
+        "home": 0.3639,
+        "draw": 0.25261,
+        "away": 0.38349
+      },
+      "market_consensus_no_vig": {
+        "home": 0.21746,
+        "draw": 0.24387,
+        "away": 0.53866
       },
       "reason": "model_market_disagreement",
       "verified_value": false,
@@ -680,7 +618,7 @@
       "away": "Olympique Lyonnais",
       "books": 14,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.450754+00:00",
+      "observed_at": "2026-12-19T19:47:50.894245+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
       "max_model_consensus_gap_pp": 15.2,
@@ -694,37 +632,6 @@
         "home": 0.24727,
         "draw": 0.261,
         "away": 0.49173
-      },
-      "reason": "model_market_disagreement",
-      "verified_value": false,
-      "value_blockers": [
-        "romanian_operator_feed_not_verified",
-        "market_line_and_settlement_not_verified",
-        "model_calibration_not_prospectively_validated",
-        "positive_edge_after_uncertainty_not_demonstrated"
-      ]
-    },
-    {
-      "league": "Ligue 1",
-      "date": "2027-01-02",
-      "home": "ESTAC Troyes",
-      "away": "Stade Rennais FC",
-      "books": 14,
-      "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.450754+00:00",
-      "historical_snapshot_only": true,
-      "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 14.7,
-      "max_cross_book_spread_pp": 2.3,
-      "model_probabilities": {
-        "home": 0.42105,
-        "draw": 0.22808,
-        "away": 0.35087
-      },
-      "market_consensus_no_vig": {
-        "home": 0.27376,
-        "draw": 0.25387,
-        "away": 0.47237
       },
       "reason": "model_market_disagreement",
       "verified_value": false,
@@ -767,16 +674,47 @@
       ]
     },
     {
+      "league": "Ligue 1",
+      "date": "2027-01-02",
+      "home": "ESTAC Troyes",
+      "away": "Stade Rennais FC",
+      "books": 14,
+      "bookmaker_independence_verified": false,
+      "observed_at": "2026-12-19T19:47:50.894245+00:00",
+      "historical_snapshot_only": true,
+      "source_timestamps_complete": true,
+      "max_model_consensus_gap_pp": 14.7,
+      "max_cross_book_spread_pp": 2.3,
+      "model_probabilities": {
+        "home": 0.42105,
+        "draw": 0.22808,
+        "away": 0.35087
+      },
+      "market_consensus_no_vig": {
+        "home": 0.27376,
+        "draw": 0.25387,
+        "away": 0.47237
+      },
+      "reason": "model_market_disagreement",
+      "verified_value": false,
+      "value_blockers": [
+        "romanian_operator_feed_not_verified",
+        "market_line_and_settlement_not_verified",
+        "model_calibration_not_prospectively_validated",
+        "positive_edge_after_uncertainty_not_demonstrated"
+      ]
+    },
+    {
       "league": "Premier League",
       "date": "2026-12-20",
       "home": "Arsenal",
       "away": "Man Utd",
-      "books": 20,
+      "books": 21,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.115352+00:00",
+      "observed_at": "2026-12-19T19:47:50.498972+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 14.1,
+      "max_model_consensus_gap_pp": 14.3,
       "max_cross_book_spread_pp": 3.7,
       "model_probabilities": {
         "home": 0.54444,
@@ -784,9 +722,9 @@
         "away": 0.22032
       },
       "market_consensus_no_vig": {
-        "home": 0.68593,
-        "draw": 0.17791,
-        "away": 0.13617
+        "home": 0.68696,
+        "draw": 0.17747,
+        "away": 0.13557
       },
       "reason": "model_market_disagreement",
       "verified_value": false,
@@ -804,7 +742,7 @@
       "away": "Angers SCO",
       "books": 14,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.450754+00:00",
+      "observed_at": "2026-12-19T19:47:50.894245+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
       "max_model_consensus_gap_pp": 14.0,
@@ -833,13 +771,13 @@
       "date": "2026-12-26",
       "home": "Newcastle",
       "away": "Man City",
-      "books": 15,
+      "books": 19,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.115352+00:00",
+      "observed_at": "2026-12-19T19:47:50.498972+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 13.9,
-      "max_cross_book_spread_pp": 2.2,
+      "max_model_consensus_gap_pp": 13.8,
+      "max_cross_book_spread_pp": 2.7,
       "model_probabilities": {
         "home": 0.37701,
         "draw": 0.24803,
@@ -847,70 +785,8 @@
       },
       "market_consensus_no_vig": {
         "home": 0.25176,
-        "draw": 0.23402,
-        "away": 0.51422
-      },
-      "reason": "model_market_disagreement",
-      "verified_value": false,
-      "value_blockers": [
-        "romanian_operator_feed_not_verified",
-        "market_line_and_settlement_not_verified",
-        "model_calibration_not_prospectively_validated",
-        "positive_edge_after_uncertainty_not_demonstrated"
-      ]
-    },
-    {
-      "league": "Premier League",
-      "date": "2026-12-26",
-      "home": "Ipswich",
-      "away": "Brentford",
-      "books": 16,
-      "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.115352+00:00",
-      "historical_snapshot_only": true,
-      "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 11.8,
-      "max_cross_book_spread_pp": 2.6,
-      "model_probabilities": {
-        "home": 0.34165,
-        "draw": 0.25144,
-        "away": 0.40691
-      },
-      "market_consensus_no_vig": {
-        "home": 0.23566,
-        "draw": 0.23957,
-        "away": 0.52478
-      },
-      "reason": "model_market_disagreement",
-      "verified_value": false,
-      "value_blockers": [
-        "romanian_operator_feed_not_verified",
-        "market_line_and_settlement_not_verified",
-        "model_calibration_not_prospectively_validated",
-        "positive_edge_after_uncertainty_not_demonstrated"
-      ]
-    },
-    {
-      "league": "Premier League",
-      "date": "2026-12-26",
-      "home": "Fulham",
-      "away": "Brighton",
-      "books": 16,
-      "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.115352+00:00",
-      "historical_snapshot_only": true,
-      "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 11.5,
-      "max_cross_book_spread_pp": 2.7,
-      "model_probabilities": {
-        "home": 0.38075,
-        "draw": 0.26168,
-        "away": 0.35757
-      },
-      "market_consensus_no_vig": {
-        "home": 0.26558,
-        "draw": 0.26518,
-        "away": 0.46923
+        "draw": 0.23539,
+        "away": 0.51285
       },
       "reason": "model_market_disagreement",
       "verified_value": false,
@@ -928,20 +804,82 @@
       "away": "Atlético de Madrid",
       "books": 20,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.200473+00:00",
+      "observed_at": "2026-12-19T19:47:50.579738+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 11.4,
-      "max_cross_book_spread_pp": 3.2,
+      "max_model_consensus_gap_pp": 11.9,
+      "max_cross_book_spread_pp": 2.8,
       "model_probabilities": {
         "home": 0.37951,
         "draw": 0.2529,
         "away": 0.36759
       },
       "market_consensus_no_vig": {
-        "home": 0.26569,
-        "draw": 0.27791,
-        "away": 0.45639
+        "home": 0.26066,
+        "draw": 0.27792,
+        "away": 0.46143
+      },
+      "reason": "model_market_disagreement",
+      "verified_value": false,
+      "value_blockers": [
+        "romanian_operator_feed_not_verified",
+        "market_line_and_settlement_not_verified",
+        "model_calibration_not_prospectively_validated",
+        "positive_edge_after_uncertainty_not_demonstrated"
+      ]
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-26",
+      "home": "Ipswich",
+      "away": "Brentford",
+      "books": 21,
+      "bookmaker_independence_verified": false,
+      "observed_at": "2026-12-19T19:47:50.498972+00:00",
+      "historical_snapshot_only": true,
+      "source_timestamps_complete": true,
+      "max_model_consensus_gap_pp": 11.9,
+      "max_cross_book_spread_pp": 2.6,
+      "model_probabilities": {
+        "home": 0.34165,
+        "draw": 0.25144,
+        "away": 0.40691
+      },
+      "market_consensus_no_vig": {
+        "home": 0.23481,
+        "draw": 0.23966,
+        "away": 0.52554
+      },
+      "reason": "model_market_disagreement",
+      "verified_value": false,
+      "value_blockers": [
+        "romanian_operator_feed_not_verified",
+        "market_line_and_settlement_not_verified",
+        "model_calibration_not_prospectively_validated",
+        "positive_edge_after_uncertainty_not_demonstrated"
+      ]
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-26",
+      "home": "Fulham",
+      "away": "Brighton",
+      "books": 21,
+      "bookmaker_independence_verified": false,
+      "observed_at": "2026-12-19T19:47:50.498972+00:00",
+      "historical_snapshot_only": true,
+      "source_timestamps_complete": true,
+      "max_model_consensus_gap_pp": 11.7,
+      "max_cross_book_spread_pp": 3.4,
+      "model_probabilities": {
+        "home": 0.38075,
+        "draw": 0.26168,
+        "away": 0.35757
+      },
+      "market_consensus_no_vig": {
+        "home": 0.26361,
+        "draw": 0.26447,
+        "away": 0.47192
       },
       "reason": "model_market_disagreement",
       "verified_value": false,
@@ -959,7 +897,7 @@
       "away": "Juventus",
       "books": 11,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.308758+00:00",
+      "observed_at": "2026-12-19T19:47:50.684162+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
       "max_model_consensus_gap_pp": 10.6,
@@ -984,26 +922,57 @@
       ]
     },
     {
+      "league": "La Liga",
+      "date": "2026-12-20",
+      "home": "Rayo Vallecano",
+      "away": "Málaga CF",
+      "books": 20,
+      "bookmaker_independence_verified": false,
+      "observed_at": "2026-12-19T19:47:50.579738+00:00",
+      "historical_snapshot_only": true,
+      "source_timestamps_complete": true,
+      "max_model_consensus_gap_pp": 10.3,
+      "max_cross_book_spread_pp": 3.9,
+      "model_probabilities": {
+        "home": 0.50057,
+        "draw": 0.2439,
+        "away": 0.25553
+      },
+      "market_consensus_no_vig": {
+        "home": 0.60383,
+        "draw": 0.22063,
+        "away": 0.17553
+      },
+      "reason": "model_market_disagreement",
+      "verified_value": false,
+      "value_blockers": [
+        "romanian_operator_feed_not_verified",
+        "market_line_and_settlement_not_verified",
+        "model_calibration_not_prospectively_validated",
+        "positive_edge_after_uncertainty_not_demonstrated"
+      ]
+    },
+    {
       "league": "Serie A",
       "date": "2026-12-20",
       "home": "Fiorentina",
       "away": "Bologna",
       "books": 21,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.308758+00:00",
+      "observed_at": "2026-12-19T19:47:50.684162+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 9.9,
-      "max_cross_book_spread_pp": 3.6,
+      "max_model_consensus_gap_pp": 10.0,
+      "max_cross_book_spread_pp": 3.7,
       "model_probabilities": {
         "home": 0.35778,
         "draw": 0.25858,
         "away": 0.38364
       },
       "market_consensus_no_vig": {
-        "home": 0.43158,
-        "draw": 0.28406,
-        "away": 0.28436
+        "home": 0.4337,
+        "draw": 0.28217,
+        "away": 0.28414
       },
       "reason": "unverified_model_and_unverified_ro_prices",
       "verified_value": false,
@@ -1019,12 +988,12 @@
       "date": "2027-01-02",
       "home": "Roma",
       "away": "Frosinone",
-      "books": 11,
+      "books": 12,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.308758+00:00",
+      "observed_at": "2026-12-19T19:47:50.684162+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 9.9,
+      "max_model_consensus_gap_pp": 10.0,
       "max_cross_book_spread_pp": 3.8,
       "model_probabilities": {
         "home": 0.56794,
@@ -1032,42 +1001,11 @@
         "away": 0.21484
       },
       "market_consensus_no_vig": {
-        "home": 0.66734,
-        "draw": 0.17751,
-        "away": 0.15515
+        "home": 0.66799,
+        "draw": 0.17677,
+        "away": 0.15524
       },
-      "reason": "model_sample_insufficient",
-      "verified_value": false,
-      "value_blockers": [
-        "romanian_operator_feed_not_verified",
-        "market_line_and_settlement_not_verified",
-        "model_calibration_not_prospectively_validated",
-        "positive_edge_after_uncertainty_not_demonstrated"
-      ]
-    },
-    {
-      "league": "La Liga",
-      "date": "2026-12-20",
-      "home": "Rayo Vallecano",
-      "away": "Málaga CF",
-      "books": 20,
-      "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.200473+00:00",
-      "historical_snapshot_only": true,
-      "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 9.9,
-      "max_cross_book_spread_pp": 3.4,
-      "model_probabilities": {
-        "home": 0.50057,
-        "draw": 0.2439,
-        "away": 0.25553
-      },
-      "market_consensus_no_vig": {
-        "home": 0.59926,
-        "draw": 0.22275,
-        "away": 0.17798
-      },
-      "reason": "unverified_model_and_unverified_ro_prices",
+      "reason": "model_market_disagreement",
       "verified_value": false,
       "value_blockers": [
         "romanian_operator_feed_not_verified",
@@ -1114,7 +1052,7 @@
       "away": "Deportivo Alavés",
       "books": 13,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.200473+00:00",
+      "observed_at": "2026-12-19T19:47:50.579738+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
       "max_model_consensus_gap_pp": 9.6,
@@ -1145,7 +1083,7 @@
       "away": "RC Deportivo",
       "books": 14,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.200473+00:00",
+      "observed_at": "2026-12-19T19:47:50.579738+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
       "max_model_consensus_gap_pp": 9.3,
@@ -1159,68 +1097,6 @@
         "home": 0.5114,
         "draw": 0.26757,
         "away": 0.22103
-      },
-      "reason": "unverified_model_and_unverified_ro_prices",
-      "verified_value": false,
-      "value_blockers": [
-        "romanian_operator_feed_not_verified",
-        "market_line_and_settlement_not_verified",
-        "model_calibration_not_prospectively_validated",
-        "positive_edge_after_uncertainty_not_demonstrated"
-      ]
-    },
-    {
-      "league": "La Liga",
-      "date": "2026-12-20",
-      "home": "Deportivo Alavés",
-      "away": "Elche CF",
-      "books": 20,
-      "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.200473+00:00",
-      "historical_snapshot_only": true,
-      "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 9.1,
-      "max_cross_book_spread_pp": 2.3,
-      "model_probabilities": {
-        "home": 0.44998,
-        "draw": 0.2488,
-        "away": 0.30122
-      },
-      "market_consensus_no_vig": {
-        "home": 0.53133,
-        "draw": 0.25886,
-        "away": 0.20981
-      },
-      "reason": "unverified_model_and_unverified_ro_prices",
-      "verified_value": false,
-      "value_blockers": [
-        "romanian_operator_feed_not_verified",
-        "market_line_and_settlement_not_verified",
-        "model_calibration_not_prospectively_validated",
-        "positive_edge_after_uncertainty_not_demonstrated"
-      ]
-    },
-    {
-      "league": "Serie A",
-      "date": "2026-12-19",
-      "home": "Sassuolo",
-      "away": "Parma",
-      "books": 21,
-      "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-18T20:29:13.151581+00:00",
-      "historical_snapshot_only": true,
-      "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 8.9,
-      "max_cross_book_spread_pp": 2.4,
-      "model_probabilities": {
-        "home": 0.42637,
-        "draw": 0.25884,
-        "away": 0.31479
-      },
-      "market_consensus_no_vig": {
-        "home": 0.51486,
-        "draw": 0.2598,
-        "away": 0.22534
       },
       "reason": "unverified_model_and_unverified_ro_prices",
       "verified_value": false,
@@ -1263,17 +1139,79 @@
       ]
     },
     {
+      "league": "La Liga",
+      "date": "2026-12-20",
+      "home": "Deportivo Alavés",
+      "away": "Elche CF",
+      "books": 20,
+      "bookmaker_independence_verified": false,
+      "observed_at": "2026-12-19T19:47:50.579738+00:00",
+      "historical_snapshot_only": true,
+      "source_timestamps_complete": true,
+      "max_model_consensus_gap_pp": 8.6,
+      "max_cross_book_spread_pp": 3.1,
+      "model_probabilities": {
+        "home": 0.44998,
+        "draw": 0.2488,
+        "away": 0.30122
+      },
+      "market_consensus_no_vig": {
+        "home": 0.52197,
+        "draw": 0.26251,
+        "away": 0.21552
+      },
+      "reason": "unverified_model_and_unverified_ro_prices",
+      "verified_value": false,
+      "value_blockers": [
+        "romanian_operator_feed_not_verified",
+        "market_line_and_settlement_not_verified",
+        "model_calibration_not_prospectively_validated",
+        "positive_edge_after_uncertainty_not_demonstrated"
+      ]
+    },
+    {
+      "league": "Bundesliga",
+      "date": "2027-01-09",
+      "home": "Eintracht Frankfurt",
+      "away": "FC Schalke 04",
+      "books": 12,
+      "bookmaker_independence_verified": false,
+      "observed_at": "2026-12-19T19:47:50.763736+00:00",
+      "historical_snapshot_only": true,
+      "source_timestamps_complete": true,
+      "max_model_consensus_gap_pp": 8.6,
+      "max_cross_book_spread_pp": 1.9,
+      "model_probabilities": {
+        "home": 0.50816,
+        "draw": 0.21827,
+        "away": 0.27357
+      },
+      "market_consensus_no_vig": {
+        "home": 0.5941,
+        "draw": 0.20906,
+        "away": 0.19684
+      },
+      "reason": "model_sample_insufficient",
+      "verified_value": false,
+      "value_blockers": [
+        "romanian_operator_feed_not_verified",
+        "market_line_and_settlement_not_verified",
+        "model_calibration_not_prospectively_validated",
+        "positive_edge_after_uncertainty_not_demonstrated"
+      ]
+    },
+    {
       "league": "Serie A",
       "date": "2027-01-02",
       "home": "Cagliari",
       "away": "Genoa",
       "books": 16,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.308758+00:00",
+      "observed_at": "2026-12-19T19:47:50.684162+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
       "max_model_consensus_gap_pp": 8.2,
-      "max_cross_book_spread_pp": 2.7,
+      "max_cross_book_spread_pp": 1.9,
       "model_probabilities": {
         "home": 0.41941,
         "draw": 0.27983,
@@ -1294,44 +1232,13 @@
       ]
     },
     {
-      "league": "Bundesliga",
-      "date": "2027-01-09",
-      "home": "Eintracht Frankfurt",
-      "away": "FC Schalke 04",
-      "books": 11,
-      "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.401230+00:00",
-      "historical_snapshot_only": true,
-      "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 8.2,
-      "max_cross_book_spread_pp": 1.8,
-      "model_probabilities": {
-        "home": 0.50816,
-        "draw": 0.21827,
-        "away": 0.27357
-      },
-      "market_consensus_no_vig": {
-        "home": 0.59063,
-        "draw": 0.21415,
-        "away": 0.19522
-      },
-      "reason": "model_sample_insufficient",
-      "verified_value": false,
-      "value_blockers": [
-        "romanian_operator_feed_not_verified",
-        "market_line_and_settlement_not_verified",
-        "model_calibration_not_prospectively_validated",
-        "positive_edge_after_uncertainty_not_demonstrated"
-      ]
-    },
-    {
       "league": "Ligue 1",
       "date": "2027-01-02",
       "home": "FC Lorient",
       "away": "AJ Auxerre",
       "books": 14,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.450754+00:00",
+      "observed_at": "2026-12-19T19:47:50.894245+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
       "max_model_consensus_gap_pp": 8.0,
@@ -1360,22 +1267,22 @@
       "date": "2026-12-26",
       "home": "Everton",
       "away": "Sunderland",
-      "books": 16,
+      "books": 21,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.115352+00:00",
+      "observed_at": "2026-12-19T19:47:50.498972+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 7.3,
-      "max_cross_book_spread_pp": 2.7,
+      "max_model_consensus_gap_pp": 7.5,
+      "max_cross_book_spread_pp": 3.4,
       "model_probabilities": {
         "home": 0.45664,
         "draw": 0.24998,
         "away": 0.29338
       },
       "market_consensus_no_vig": {
-        "home": 0.50943,
-        "draw": 0.26983,
-        "away": 0.22073
+        "home": 0.51184,
+        "draw": 0.27009,
+        "away": 0.21807
       },
       "reason": "unverified_model_and_unverified_ro_prices",
       "verified_value": false,
@@ -1393,51 +1300,20 @@
       "away": "Cagliari",
       "books": 21,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.308758+00:00",
+      "observed_at": "2026-12-19T19:47:50.684162+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 6.8,
-      "max_cross_book_spread_pp": 3.0,
+      "max_model_consensus_gap_pp": 6.7,
+      "max_cross_book_spread_pp": 3.1,
       "model_probabilities": {
         "home": 0.4438,
         "draw": 0.24861,
         "away": 0.30759
       },
       "market_consensus_no_vig": {
-        "home": 0.47241,
-        "draw": 0.28843,
-        "away": 0.23916
-      },
-      "reason": "unverified_model_and_unverified_ro_prices",
-      "verified_value": false,
-      "value_blockers": [
-        "romanian_operator_feed_not_verified",
-        "market_line_and_settlement_not_verified",
-        "model_calibration_not_prospectively_validated",
-        "positive_edge_after_uncertainty_not_demonstrated"
-      ]
-    },
-    {
-      "league": "Premier League",
-      "date": "2026-12-21",
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "books": 19,
-      "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.115352+00:00",
-      "historical_snapshot_only": true,
-      "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 6.8,
-      "max_cross_book_spread_pp": 3.3,
-      "model_probabilities": {
-        "home": 0.41495,
-        "draw": 0.23618,
-        "away": 0.34887
-      },
-      "market_consensus_no_vig": {
-        "home": 0.46932,
-        "draw": 0.24952,
-        "away": 0.28115
+        "home": 0.46831,
+        "draw": 0.29081,
+        "away": 0.24088
       },
       "reason": "unverified_model_and_unverified_ro_prices",
       "verified_value": false,
@@ -1480,26 +1356,57 @@
       ]
     },
     {
+      "league": "Premier League",
+      "date": "2026-12-21",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "books": 21,
+      "bookmaker_independence_verified": false,
+      "observed_at": "2026-12-19T19:47:50.498972+00:00",
+      "historical_snapshot_only": true,
+      "source_timestamps_complete": true,
+      "max_model_consensus_gap_pp": 6.6,
+      "max_cross_book_spread_pp": 3.3,
+      "model_probabilities": {
+        "home": 0.41495,
+        "draw": 0.23618,
+        "away": 0.34887
+      },
+      "market_consensus_no_vig": {
+        "home": 0.46742,
+        "draw": 0.24929,
+        "away": 0.28329
+      },
+      "reason": "unverified_model_and_unverified_ro_prices",
+      "verified_value": false,
+      "value_blockers": [
+        "romanian_operator_feed_not_verified",
+        "market_line_and_settlement_not_verified",
+        "model_calibration_not_prospectively_validated",
+        "positive_edge_after_uncertainty_not_demonstrated"
+      ]
+    },
+    {
       "league": "Serie A",
       "date": "2026-12-20",
       "home": "Genoa",
       "away": "Udinese",
       "books": 21,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.308758+00:00",
+      "observed_at": "2026-12-19T19:47:50.684162+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
       "max_model_consensus_gap_pp": 6.2,
-      "max_cross_book_spread_pp": 3.3,
+      "max_cross_book_spread_pp": 3.2,
       "model_probabilities": {
         "home": 0.41225,
         "draw": 0.25041,
         "away": 0.33734
       },
       "market_consensus_no_vig": {
-        "home": 0.41699,
-        "draw": 0.30775,
-        "away": 0.27525
+        "home": 0.41808,
+        "draw": 0.30659,
+        "away": 0.27532
       },
       "reason": "unverified_model_and_unverified_ro_prices",
       "verified_value": false,
@@ -1515,22 +1422,22 @@
       "date": "2026-12-21",
       "home": "Athletic Club",
       "away": "Real Betis",
-      "books": 19,
+      "books": 20,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.200473+00:00",
+      "observed_at": "2026-12-19T19:47:50.579738+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
       "max_model_consensus_gap_pp": 6.0,
-      "max_cross_book_spread_pp": 3.2,
+      "max_cross_book_spread_pp": 4.0,
       "model_probabilities": {
         "home": 0.43193,
         "draw": 0.2503,
         "away": 0.31777
       },
       "market_consensus_no_vig": {
-        "home": 0.48957,
-        "draw": 0.25266,
-        "away": 0.25777
+        "home": 0.49156,
+        "draw": 0.25046,
+        "away": 0.25798
       },
       "reason": "unverified_model_and_unverified_ro_prices",
       "verified_value": false,
@@ -1546,22 +1453,53 @@
       "date": "2027-01-02",
       "home": "Torino",
       "away": "Venezia",
-      "books": 11,
+      "books": 16,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.308758+00:00",
+      "observed_at": "2026-12-19T19:47:50.684162+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 5.8,
-      "max_cross_book_spread_pp": 1.9,
+      "max_model_consensus_gap_pp": 5.6,
+      "max_cross_book_spread_pp": 1.7,
       "model_probabilities": {
         "home": 0.46568,
         "draw": 0.25252,
         "away": 0.2818
       },
       "market_consensus_no_vig": {
-        "home": 0.40765,
-        "draw": 0.2858,
-        "away": 0.30656
+        "home": 0.41012,
+        "draw": 0.28393,
+        "away": 0.30595
+      },
+      "reason": "unverified_model_and_unverified_ro_prices",
+      "verified_value": false,
+      "value_blockers": [
+        "romanian_operator_feed_not_verified",
+        "market_line_and_settlement_not_verified",
+        "model_calibration_not_prospectively_validated",
+        "positive_edge_after_uncertainty_not_demonstrated"
+      ]
+    },
+    {
+      "league": "La Liga",
+      "date": "2027-01-02",
+      "home": "Real Sociedad",
+      "away": "CA Osasuna",
+      "books": 16,
+      "bookmaker_independence_verified": false,
+      "observed_at": "2026-12-19T19:47:50.579738+00:00",
+      "historical_snapshot_only": true,
+      "source_timestamps_complete": true,
+      "max_model_consensus_gap_pp": 5.5,
+      "max_cross_book_spread_pp": 4.7,
+      "model_probabilities": {
+        "home": 0.50227,
+        "draw": 0.23185,
+        "away": 0.26588
+      },
+      "market_consensus_no_vig": {
+        "home": 0.55576,
+        "draw": 0.23309,
+        "away": 0.21115
       },
       "reason": "unverified_model_and_unverified_ro_prices",
       "verified_value": false,
@@ -1577,9 +1515,9 @@
       "date": "2027-01-02",
       "home": "Fiorentina",
       "away": "Lazio",
-      "books": 11,
+      "books": 16,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.308758+00:00",
+      "observed_at": "2026-12-19T19:47:50.684162+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
       "max_model_consensus_gap_pp": 5.5,
@@ -1590,9 +1528,40 @@
         "away": 0.43662
       },
       "market_consensus_no_vig": {
-        "home": 0.34788,
-        "draw": 0.27098,
-        "away": 0.38114
+        "home": 0.35108,
+        "draw": 0.26772,
+        "away": 0.3812
+      },
+      "reason": "unverified_model_and_unverified_ro_prices",
+      "verified_value": false,
+      "value_blockers": [
+        "romanian_operator_feed_not_verified",
+        "market_line_and_settlement_not_verified",
+        "model_calibration_not_prospectively_validated",
+        "positive_edge_after_uncertainty_not_demonstrated"
+      ]
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-26",
+      "home": "Spurs",
+      "away": "Bournemouth",
+      "books": 20,
+      "bookmaker_independence_verified": false,
+      "observed_at": "2026-12-19T19:47:50.498972+00:00",
+      "historical_snapshot_only": true,
+      "source_timestamps_complete": true,
+      "max_model_consensus_gap_pp": 5.4,
+      "max_cross_book_spread_pp": 2.4,
+      "model_probabilities": {
+        "home": 0.41076,
+        "draw": 0.24464,
+        "away": 0.3446
+      },
+      "market_consensus_no_vig": {
+        "home": 0.44264,
+        "draw": 0.26656,
+        "away": 0.29081
       },
       "reason": "unverified_model_and_unverified_ro_prices",
       "verified_value": false,
@@ -1610,7 +1579,7 @@
       "away": "RC Strasbourg Alsace",
       "books": 14,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.450754+00:00",
+      "observed_at": "2026-12-19T19:47:50.894245+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
       "max_model_consensus_gap_pp": 5.3,
@@ -1636,43 +1605,12 @@
     },
     {
       "league": "Premier League",
-      "date": "2026-12-26",
-      "home": "Spurs",
-      "away": "Bournemouth",
-      "books": 16,
-      "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.115352+00:00",
-      "historical_snapshot_only": true,
-      "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 5.3,
-      "max_cross_book_spread_pp": 2.4,
-      "model_probabilities": {
-        "home": 0.41076,
-        "draw": 0.24464,
-        "away": 0.3446
-      },
-      "market_consensus_no_vig": {
-        "home": 0.44256,
-        "draw": 0.26602,
-        "away": 0.29142
-      },
-      "reason": "unverified_model_and_unverified_ro_prices",
-      "verified_value": false,
-      "value_blockers": [
-        "romanian_operator_feed_not_verified",
-        "market_line_and_settlement_not_verified",
-        "model_calibration_not_prospectively_validated",
-        "positive_edge_after_uncertainty_not_demonstrated"
-      ]
-    },
-    {
-      "league": "Premier League",
       "date": "2026-12-27",
       "home": "Man Utd",
       "away": "Nott'm Forest",
-      "books": 16,
+      "books": 19,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.115352+00:00",
+      "observed_at": "2026-12-19T19:47:50.498972+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
       "max_model_consensus_gap_pp": 5.0,
@@ -1683,40 +1621,9 @@
         "away": 0.33947
       },
       "market_consensus_no_vig": {
-        "home": 0.44838,
-        "draw": 0.26249,
-        "away": 0.28913
-      },
-      "reason": "unverified_model_and_unverified_ro_prices",
-      "verified_value": false,
-      "value_blockers": [
-        "romanian_operator_feed_not_verified",
-        "market_line_and_settlement_not_verified",
-        "model_calibration_not_prospectively_validated",
-        "positive_edge_after_uncertainty_not_demonstrated"
-      ]
-    },
-    {
-      "league": "Premier League",
-      "date": "2026-12-19",
-      "home": "Leeds",
-      "away": "Fulham",
-      "books": 20,
-      "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.115352+00:00",
-      "historical_snapshot_only": true,
-      "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 4.8,
-      "max_cross_book_spread_pp": 2.4,
-      "model_probabilities": {
-        "home": 0.47987,
-        "draw": 0.26161,
-        "away": 0.25852
-      },
-      "market_consensus_no_vig": {
-        "home": 0.50732,
-        "draw": 0.2821,
-        "away": 0.21059
+        "home": 0.44876,
+        "draw": 0.26177,
+        "away": 0.28947
       },
       "reason": "unverified_model_and_unverified_ro_prices",
       "verified_value": false,
@@ -1734,10 +1641,10 @@
       "away": "Elche CF",
       "books": 15,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.200473+00:00",
+      "observed_at": "2026-12-19T19:47:50.579738+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 4.8,
+      "max_model_consensus_gap_pp": 4.7,
       "max_cross_book_spread_pp": 2.6,
       "model_probabilities": {
         "home": 0.35578,
@@ -1745,9 +1652,9 @@
         "away": 0.40408
       },
       "market_consensus_no_vig": {
-        "home": 0.37484,
-        "draw": 0.26953,
-        "away": 0.35562
+        "home": 0.37378,
+        "draw": 0.26877,
+        "away": 0.35746
       },
       "reason": "unverified_model_and_unverified_ro_prices",
       "verified_value": false,
@@ -1763,9 +1670,9 @@
       "date": "2027-01-02",
       "home": "Stade Brestois 29",
       "away": "Olympique de Marseille",
-      "books": 14,
+      "books": 15,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.450754+00:00",
+      "observed_at": "2026-12-19T19:47:50.894245+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
       "max_model_consensus_gap_pp": 4.7,
@@ -1776,9 +1683,9 @@
         "away": 0.34351
       },
       "market_consensus_no_vig": {
-        "home": 0.35926,
-        "draw": 0.26492,
-        "away": 0.37582
+        "home": 0.35955,
+        "draw": 0.26451,
+        "away": 0.37593
       },
       "reason": "unverified_model_and_unverified_ro_prices",
       "verified_value": false,
@@ -1827,7 +1734,7 @@
       "away": "Levante UD",
       "books": 20,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.200473+00:00",
+      "observed_at": "2026-12-19T19:47:50.579738+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
       "max_model_consensus_gap_pp": 4.3,
@@ -1838,9 +1745,9 @@
         "away": 0.29564
       },
       "market_consensus_no_vig": {
-        "home": 0.39178,
-        "draw": 0.30333,
-        "away": 0.30488
+        "home": 0.39189,
+        "draw": 0.3031,
+        "away": 0.30501
       },
       "reason": "unverified_model_and_unverified_ro_prices",
       "verified_value": false,
@@ -1858,82 +1765,20 @@
       "away": "VfB Stuttgart",
       "books": 21,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.401230+00:00",
+      "observed_at": "2026-12-19T19:47:50.763736+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 4.1,
-      "max_cross_book_spread_pp": 2.8,
+      "max_model_consensus_gap_pp": 4.2,
+      "max_cross_book_spread_pp": 3.2,
       "model_probabilities": {
         "home": 0.48759,
         "draw": 0.21596,
         "away": 0.29645
       },
       "market_consensus_no_vig": {
-        "home": 0.47152,
-        "draw": 0.2569,
-        "away": 0.27158
-      },
-      "reason": "unverified_model_and_unverified_ro_prices",
-      "verified_value": false,
-      "value_blockers": [
-        "romanian_operator_feed_not_verified",
-        "market_line_and_settlement_not_verified",
-        "model_calibration_not_prospectively_validated",
-        "positive_edge_after_uncertainty_not_demonstrated"
-      ]
-    },
-    {
-      "league": "La Liga",
-      "date": "2027-01-02",
-      "home": "Real Sociedad",
-      "away": "CA Osasuna",
-      "books": 15,
-      "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.200473+00:00",
-      "historical_snapshot_only": true,
-      "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 4.1,
-      "max_cross_book_spread_pp": 1.8,
-      "model_probabilities": {
-        "home": 0.50227,
-        "draw": 0.23185,
-        "away": 0.26588
-      },
-      "market_consensus_no_vig": {
-        "home": 0.53038,
-        "draw": 0.2444,
-        "away": 0.22522
-      },
-      "reason": "unverified_model_and_unverified_ro_prices",
-      "verified_value": false,
-      "value_blockers": [
-        "romanian_operator_feed_not_verified",
-        "market_line_and_settlement_not_verified",
-        "model_calibration_not_prospectively_validated",
-        "positive_edge_after_uncertainty_not_demonstrated"
-      ]
-    },
-    {
-      "league": "Premier League",
-      "date": "2026-12-19",
-      "home": "Liverpool",
-      "away": "Spurs",
-      "books": 20,
-      "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.115352+00:00",
-      "historical_snapshot_only": true,
-      "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 4.0,
-      "max_cross_book_spread_pp": 3.7,
-      "model_probabilities": {
-        "home": 0.45854,
-        "draw": 0.26254,
-        "away": 0.27892
-      },
-      "market_consensus_no_vig": {
-        "home": 0.49836,
-        "draw": 0.24572,
-        "away": 0.25592
+        "home": 0.47332,
+        "draw": 0.25757,
+        "away": 0.26911
       },
       "reason": "unverified_model_and_unverified_ro_prices",
       "verified_value": false,
@@ -1949,9 +1794,9 @@
       "date": "2027-01-02",
       "home": "Levante UD",
       "away": "Valencia CF",
-      "books": 15,
+      "books": 17,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.200473+00:00",
+      "observed_at": "2026-12-19T19:47:50.579738+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
       "max_model_consensus_gap_pp": 3.9,
@@ -1962,9 +1807,9 @@
         "away": 0.35627
       },
       "market_consensus_no_vig": {
-        "home": 0.36491,
-        "draw": 0.28113,
-        "away": 0.35396
+        "home": 0.36516,
+        "draw": 0.28133,
+        "away": 0.35351
       },
       "reason": "unverified_model_and_unverified_ro_prices",
       "verified_value": false,
@@ -2011,9 +1856,9 @@
       "date": "2026-12-26",
       "home": "Aston Villa",
       "away": "Leeds",
-      "books": 17,
+      "books": 21,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.115352+00:00",
+      "observed_at": "2026-12-19T19:47:50.498972+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
       "max_model_consensus_gap_pp": 3.5,
@@ -2038,26 +1883,57 @@
       ]
     },
     {
+      "league": "Premier League",
+      "date": "2026-12-20",
+      "home": "Sunderland",
+      "away": "Crystal Palace",
+      "books": 21,
+      "bookmaker_independence_verified": false,
+      "observed_at": "2026-12-19T19:47:50.498972+00:00",
+      "historical_snapshot_only": true,
+      "source_timestamps_complete": true,
+      "max_model_consensus_gap_pp": 3.1,
+      "max_cross_book_spread_pp": 2.6,
+      "model_probabilities": {
+        "home": 0.42873,
+        "draw": 0.25848,
+        "away": 0.31279
+      },
+      "market_consensus_no_vig": {
+        "home": 0.39777,
+        "draw": 0.28515,
+        "away": 0.31708
+      },
+      "reason": "unverified_model_and_unverified_ro_prices",
+      "verified_value": false,
+      "value_blockers": [
+        "romanian_operator_feed_not_verified",
+        "market_line_and_settlement_not_verified",
+        "model_calibration_not_prospectively_validated",
+        "positive_edge_after_uncertainty_not_demonstrated"
+      ]
+    },
+    {
       "league": "Serie A",
       "date": "2026-12-20",
       "home": "Venezia",
       "away": "Monza",
       "books": 21,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.308758+00:00",
+      "observed_at": "2026-12-19T19:47:50.684162+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
       "max_model_consensus_gap_pp": 3.0,
-      "max_cross_book_spread_pp": 3.0,
+      "max_cross_book_spread_pp": 2.7,
       "model_probabilities": {
         "home": 0.4353,
         "draw": 0.24994,
         "away": 0.31476
       },
       "market_consensus_no_vig": {
-        "home": 0.4135,
-        "draw": 0.27972,
-        "away": 0.30679
+        "home": 0.41318,
+        "draw": 0.27987,
+        "away": 0.30695
       },
       "reason": "unverified_model_and_unverified_ro_prices",
       "verified_value": false,
@@ -2075,7 +1951,7 @@
       "away": "Atalanta",
       "books": 11,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.308758+00:00",
+      "observed_at": "2026-12-19T19:47:50.684162+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
       "max_model_consensus_gap_pp": 2.8,
@@ -2086,40 +1962,9 @@
         "away": 0.42366
       },
       "market_consensus_no_vig": {
-        "home": 0.29349,
-        "draw": 0.26286,
-        "away": 0.44365
-      },
-      "reason": "unverified_model_and_unverified_ro_prices",
-      "verified_value": false,
-      "value_blockers": [
-        "romanian_operator_feed_not_verified",
-        "market_line_and_settlement_not_verified",
-        "model_calibration_not_prospectively_validated",
-        "positive_edge_after_uncertainty_not_demonstrated"
-      ]
-    },
-    {
-      "league": "Premier League",
-      "date": "2026-12-20",
-      "home": "Sunderland",
-      "away": "Crystal Palace",
-      "books": 20,
-      "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.115352+00:00",
-      "historical_snapshot_only": true,
-      "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 2.5,
-      "max_cross_book_spread_pp": 2.3,
-      "model_probabilities": {
-        "home": 0.42873,
-        "draw": 0.25848,
-        "away": 0.31279
-      },
-      "market_consensus_no_vig": {
-        "home": 0.40716,
-        "draw": 0.28361,
-        "away": 0.30923
+        "home": 0.29335,
+        "draw": 0.26273,
+        "away": 0.44393
       },
       "reason": "unverified_model_and_unverified_ro_prices",
       "verified_value": false,
@@ -2137,7 +1982,7 @@
       "away": "Sevilla FC",
       "books": 15,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.200473+00:00",
+      "observed_at": "2026-12-19T19:47:50.579738+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
       "max_model_consensus_gap_pp": 2.5,
@@ -2148,9 +1993,9 @@
         "away": 0.26035
       },
       "market_consensus_no_vig": {
-        "home": 0.48607,
-        "draw": 0.25244,
-        "away": 0.26148
+        "home": 0.48595,
+        "draw": 0.25263,
+        "away": 0.26142
       },
       "reason": "unverified_model_and_unverified_ro_prices",
       "verified_value": false,
@@ -2166,22 +2011,22 @@
       "date": "2026-12-20",
       "home": "Nott'm Forest",
       "away": "Everton",
-      "books": 20,
+      "books": 21,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.115352+00:00",
+      "observed_at": "2026-12-19T19:47:50.498972+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
       "max_model_consensus_gap_pp": 2.4,
-      "max_cross_book_spread_pp": 2.6,
+      "max_cross_book_spread_pp": 3.2,
       "model_probabilities": {
         "home": 0.43403,
         "draw": 0.27301,
         "away": 0.29296
       },
       "market_consensus_no_vig": {
-        "home": 0.44549,
-        "draw": 0.28551,
-        "away": 0.26901
+        "home": 0.44597,
+        "draw": 0.28516,
+        "away": 0.26887
       },
       "reason": "unverified_model_and_unverified_ro_prices",
       "verified_value": false,
@@ -2199,20 +2044,20 @@
       "away": "FC Augsburg",
       "books": 8,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.401230+00:00",
+      "observed_at": "2026-12-19T19:47:50.763736+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
       "max_model_consensus_gap_pp": 2.1,
-      "max_cross_book_spread_pp": 2.6,
+      "max_cross_book_spread_pp": 2.0,
       "model_probabilities": {
         "home": 0.49785,
         "draw": 0.2161,
         "away": 0.28605
       },
       "market_consensus_no_vig": {
-        "home": 0.51829,
-        "draw": 0.21652,
-        "away": 0.26519
+        "home": 0.51902,
+        "draw": 0.21456,
+        "away": 0.26642
       },
       "reason": "unverified_model_and_unverified_ro_prices",
       "verified_value": false,
@@ -2230,7 +2075,7 @@
       "away": "Borussia Mönchengladbach",
       "books": 21,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.401230+00:00",
+      "observed_at": "2026-12-19T19:47:50.763736+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
       "max_model_consensus_gap_pp": 1.9,
@@ -2241,9 +2086,9 @@
         "away": 0.29849
       },
       "market_consensus_no_vig": {
-        "home": 0.43384,
-        "draw": 0.25333,
-        "away": 0.31283
+        "home": 0.4337,
+        "draw": 0.25459,
+        "away": 0.31171
       },
       "reason": "model_sample_insufficient",
       "verified_value": false,
@@ -2261,20 +2106,20 @@
       "away": "Napoli",
       "books": 21,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.308758+00:00",
+      "observed_at": "2026-12-19T19:47:50.684162+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
-      "max_model_consensus_gap_pp": 1.6,
-      "max_cross_book_spread_pp": 2.5,
+      "max_model_consensus_gap_pp": 1.4,
+      "max_cross_book_spread_pp": 2.3,
       "model_probabilities": {
         "home": 0.39239,
         "draw": 0.25693,
         "away": 0.35068
       },
       "market_consensus_no_vig": {
-        "home": 0.38509,
-        "draw": 0.24811,
-        "away": 0.3668
+        "home": 0.38639,
+        "draw": 0.24912,
+        "away": 0.36449
       },
       "reason": "unverified_model_and_unverified_ro_prices",
       "verified_value": false,
@@ -2292,7 +2137,7 @@
       "away": "OGC Nice",
       "books": 14,
       "bookmaker_independence_verified": false,
-      "observed_at": "2026-12-19T14:04:26.450754+00:00",
+      "observed_at": "2026-12-19T19:47:50.894245+00:00",
       "historical_snapshot_only": true,
       "source_timestamps_complete": true,
       "max_model_consensus_gap_pp": 1.3,
