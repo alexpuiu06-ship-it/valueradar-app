@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T20:38:29.443847+00:00",
-  "analysis_generated_at": "2026-12-18T20:38:11.743415+00:00",
+  "generated_at": "2026-12-19T05:28:33.506412+00:00",
+  "analysis_generated_at": "2026-12-19T05:28:13.239990+00:00",
   "pipeline_version": "validated_identity_v2",
   "verified_value": false,
   "hypothetical_roi": null,
@@ -23,18 +23,17 @@
   },
   "settlement": {
     "schema_version": 2,
-    "generated_at": "2026-12-18T20:38:11.743415+00:00",
-    "forecasts": 3420,
-    "unique_fixtures": 484,
+    "generated_at": "2026-12-19T05:28:13.239990+00:00",
+    "forecasts": 3425,
+    "unique_fixtures": 485,
     "counts": {
       "blocked_creation_evidence": 25,
-      "settled_with_evidence": 915,
+      "settled_with_evidence": 921,
       "settled_result_conflict": 2,
-      "awaiting_result": 155,
+      "awaiting_result": 150,
       "blocked_kickoff_conflict": 1260,
-      "awaiting_statistics": 3,
-      "in_progress": 10,
-      "upcoming": 1050
+      "awaiting_statistics": 12,
+      "upcoming": 1055
     },
     "by_pipeline_version": {
       "legacy_unversioned": {
@@ -45,68 +44,62 @@
       },
       "validated_identity_v2": {
         "blocked_kickoff_conflict": 1260,
-        "awaiting_result": 95,
-        "awaiting_statistics": 3,
-        "settled_with_evidence": 2,
-        "in_progress": 10,
-        "upcoming": 1050
+        "awaiting_result": 90,
+        "awaiting_statistics": 12,
+        "settled_with_evidence": 8,
+        "upcoming": 1055
       }
     },
-    "settled_records": 1465,
+    "settled_records": 1471,
     "by_market": {
       "corners": {
         "blocked_creation_evidence": 5,
         "settled_with_evidence": 183,
-        "awaiting_result": 31,
+        "awaiting_result": 30,
         "blocked_kickoff_conflict": 252,
-        "awaiting_statistics": 1,
-        "in_progress": 2,
-        "upcoming": 210
+        "awaiting_statistics": 4,
+        "upcoming": 211
       },
       "fouls": {
         "blocked_creation_evidence": 5,
         "settled_with_evidence": 183,
-        "awaiting_result": 31,
+        "awaiting_result": 30,
         "blocked_kickoff_conflict": 252,
-        "awaiting_statistics": 1,
-        "in_progress": 2,
-        "upcoming": 210
+        "awaiting_statistics": 4,
+        "upcoming": 211
       },
       "goals": {
         "blocked_creation_evidence": 5,
-        "settled_with_evidence": 183,
+        "settled_with_evidence": 186,
         "settled_result_conflict": 1,
-        "awaiting_result": 31,
+        "awaiting_result": 30,
         "blocked_kickoff_conflict": 252,
-        "in_progress": 2,
-        "upcoming": 210
+        "upcoming": 211
       },
       "h2h": {
         "blocked_creation_evidence": 5,
-        "settled_with_evidence": 183,
+        "settled_with_evidence": 186,
         "settled_result_conflict": 1,
-        "awaiting_result": 31,
+        "awaiting_result": 30,
         "blocked_kickoff_conflict": 252,
-        "in_progress": 2,
-        "upcoming": 210
+        "upcoming": 211
       },
       "yellow": {
         "blocked_creation_evidence": 5,
         "settled_with_evidence": 183,
-        "awaiting_result": 31,
+        "awaiting_result": 30,
         "blocked_kickoff_conflict": 252,
-        "awaiting_statistics": 1,
-        "in_progress": 2,
-        "upcoming": 210
+        "awaiting_statistics": 4,
+        "upcoming": 211
       }
     },
     "by_league": {
       "Bundesliga": {
         "blocked_creation_evidence": 5,
-        "settled_with_evidence": 173,
+        "settled_with_evidence": 175,
         "settled_result_conflict": 2,
         "blocked_kickoff_conflict": 225,
-        "in_progress": 5,
+        "awaiting_statistics": 3,
         "upcoming": 175
       },
       "La Liga": {
@@ -127,14 +120,13 @@
         "blocked_creation_evidence": 5,
         "settled_with_evidence": 245,
         "blocked_kickoff_conflict": 300,
-        "upcoming": 295
+        "upcoming": 300
       },
       "Serie A": {
         "blocked_creation_evidence": 5,
-        "settled_with_evidence": 185,
+        "settled_with_evidence": 189,
         "blocked_kickoff_conflict": 250,
-        "awaiting_result": 5,
-        "in_progress": 5,
+        "awaiting_statistics": 6,
         "upcoming": 240
       }
     },
