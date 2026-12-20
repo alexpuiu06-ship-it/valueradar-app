@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T23:11:32.822995+00:00",
-  "forecasts": 3425,
-  "unique_fixtures": 485,
+  "generated_at": "2026-12-20T05:18:41.401233+00:00",
+  "forecasts": 3485,
+  "unique_fixtures": 497,
   "counts": {
     "blocked_creation_evidence": 25,
-    "settled_with_evidence": 921,
+    "settled_with_evidence": 955,
     "settled_result_conflict": 2,
-    "awaiting_result": 235,
+    "awaiting_result": 200,
     "blocked_kickoff_conflict": 1260,
-    "awaiting_statistics": 12,
-    "upcoming": 970
+    "awaiting_statistics": 63,
+    "upcoming": 980
   },
   "by_pipeline_version": {
     "legacy_unversioned": {
@@ -21,13 +21,13 @@
     },
     "validated_identity_v2": {
       "blocked_kickoff_conflict": 1260,
-      "awaiting_result": 175,
-      "awaiting_statistics": 12,
-      "settled_with_evidence": 8,
-      "upcoming": 970
+      "awaiting_result": 140,
+      "awaiting_statistics": 63,
+      "settled_with_evidence": 42,
+      "upcoming": 980
     }
   },
-  "settled_records": 1471,
+  "settled_records": 1505,
   "excluded_settled_ids": [
     "0060a3b647588df737a0d08fec4128c14795d2f23fd3f1c3212ec7155920a557",
     "00f8d57c88ddbf540d884e568890b83de5240c8bff5432c7af1745537c9448ef",
@@ -584,61 +584,60 @@
     "corners": {
       "blocked_creation_evidence": 5,
       "settled_with_evidence": 183,
-      "awaiting_result": 47,
+      "awaiting_result": 40,
       "blocked_kickoff_conflict": 252,
-      "awaiting_statistics": 4,
-      "upcoming": 194
+      "awaiting_statistics": 21,
+      "upcoming": 196
     },
     "fouls": {
       "blocked_creation_evidence": 5,
       "settled_with_evidence": 183,
-      "awaiting_result": 47,
+      "awaiting_result": 40,
       "blocked_kickoff_conflict": 252,
-      "awaiting_statistics": 4,
-      "upcoming": 194
+      "awaiting_statistics": 21,
+      "upcoming": 196
     },
     "goals": {
       "blocked_creation_evidence": 5,
-      "settled_with_evidence": 186,
+      "settled_with_evidence": 203,
       "settled_result_conflict": 1,
-      "awaiting_result": 47,
+      "awaiting_result": 40,
       "blocked_kickoff_conflict": 252,
-      "upcoming": 194
+      "upcoming": 196
     },
     "h2h": {
       "blocked_creation_evidence": 5,
-      "settled_with_evidence": 186,
+      "settled_with_evidence": 203,
       "settled_result_conflict": 1,
-      "awaiting_result": 47,
+      "awaiting_result": 40,
       "blocked_kickoff_conflict": 252,
-      "upcoming": 194
+      "upcoming": 196
     },
     "yellow": {
       "blocked_creation_evidence": 5,
       "settled_with_evidence": 183,
-      "awaiting_result": 47,
+      "awaiting_result": 40,
       "blocked_kickoff_conflict": 252,
-      "awaiting_statistics": 4,
-      "upcoming": 194
+      "awaiting_statistics": 21,
+      "upcoming": 196
     }
   },
   "by_league": {
     "Bundesliga": {
       "blocked_creation_evidence": 5,
-      "settled_with_evidence": 175,
+      "settled_with_evidence": 185,
       "settled_result_conflict": 2,
       "blocked_kickoff_conflict": 225,
-      "awaiting_statistics": 3,
-      "awaiting_result": 25,
+      "awaiting_statistics": 18,
       "upcoming": 150
     },
     "La Liga": {
       "blocked_creation_evidence": 5,
-      "settled_with_evidence": 137,
-      "awaiting_result": 170,
+      "settled_with_evidence": 145,
+      "awaiting_result": 200,
       "blocked_kickoff_conflict": 260,
-      "awaiting_statistics": 3,
-      "upcoming": 230
+      "awaiting_statistics": 15,
+      "upcoming": 210
     },
     "Ligue 1": {
       "blocked_creation_evidence": 5,
@@ -648,18 +647,17 @@
     },
     "Premier League": {
       "blocked_creation_evidence": 5,
-      "settled_with_evidence": 245,
+      "settled_with_evidence": 255,
       "blocked_kickoff_conflict": 300,
-      "awaiting_result": 25,
+      "awaiting_statistics": 15,
       "upcoming": 275
     },
     "Serie A": {
       "blocked_creation_evidence": 5,
-      "settled_with_evidence": 189,
+      "settled_with_evidence": 195,
       "blocked_kickoff_conflict": 250,
-      "awaiting_statistics": 6,
-      "awaiting_result": 15,
-      "upcoming": 225
+      "awaiting_statistics": 15,
+      "upcoming": 255
     }
   },
   "overdue_after_hours": 48,
