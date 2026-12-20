@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "PropLine",
-  "generated_at": "2026-12-20T11:06:56.078582+00:00",
+  "generated_at": "2026-12-20T12:48:23.950714+00:00",
   "retention_days": 90,
   "max_records": 512,
   "records": [
@@ -5208,6 +5208,135 @@
               "complete": 0,
               "matched": 0,
               "rejections": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-12-20T12:48:23.763561+00:00",
+      "day_ro": "2026-12-20",
+      "max_quote_age_seconds": 120,
+      "authenticated_requests": 5,
+      "leagues": [
+        {
+          "league": "Premier League",
+          "status": "incomplete_quote_validation",
+          "received_at": "2026-12-20T12:48:22.259439+00:00",
+          "delivery_filter_seconds": 120,
+          "error": null,
+          "books": {
+            "superbet_ro": {
+              "received": 9,
+              "complete": 8,
+              "matched": 8,
+              "rejections": {
+                "unsupported_selection_identity": 1
+              }
+            },
+            "netbet_ro": {
+              "received": 22,
+              "complete": 0,
+              "matched": 0,
+              "rejections": {
+                "stale_market_timestamp": 22
+              }
+            }
+          }
+        },
+        {
+          "league": "La Liga",
+          "status": "incomplete_quote_validation",
+          "received_at": "2026-12-20T12:48:22.551117+00:00",
+          "delivery_filter_seconds": 120,
+          "error": null,
+          "books": {
+            "superbet_ro": {
+              "received": 6,
+              "complete": 0,
+              "matched": 0,
+              "rejections": {
+                "stale_market_timestamp": 6
+              }
+            },
+            "netbet_ro": {
+              "received": 16,
+              "complete": 13,
+              "matched": 13,
+              "rejections": {
+                "unsupported_selection_identity": 3
+              }
+            }
+          }
+        },
+        {
+          "league": "Serie A",
+          "status": "diagnostic_only",
+          "received_at": "2026-12-20T12:48:22.835330+00:00",
+          "delivery_filter_seconds": 120,
+          "error": null,
+          "books": {
+            "superbet_ro": {
+              "received": 4,
+              "complete": 4,
+              "matched": 4,
+              "rejections": {}
+            },
+            "netbet_ro": {
+              "received": 13,
+              "complete": 13,
+              "matched": 13,
+              "rejections": {}
+            }
+          }
+        },
+        {
+          "league": "Bundesliga",
+          "status": "incomplete_quote_validation",
+          "received_at": "2026-12-20T12:48:23.269239+00:00",
+          "delivery_filter_seconds": 120,
+          "error": null,
+          "books": {
+            "superbet_ro": {
+              "received": 3,
+              "complete": 2,
+              "matched": 0,
+              "rejections": {
+                "fixture_identity_or_kickoff_not_matched": 2,
+                "unsupported_selection_identity": 1
+              }
+            },
+            "netbet_ro": {
+              "received": 12,
+              "complete": 4,
+              "matched": 4,
+              "rejections": {
+                "unsupported_selection_identity": 6,
+                "stale_market_timestamp": 2
+              }
+            }
+          }
+        },
+        {
+          "league": "Ligue 1",
+          "status": "incomplete_quote_validation",
+          "received_at": "2026-12-20T12:48:23.761622+00:00",
+          "delivery_filter_seconds": 120,
+          "error": null,
+          "books": {
+            "superbet_ro": {
+              "received": 0,
+              "complete": 0,
+              "matched": 0,
+              "rejections": {}
+            },
+            "netbet_ro": {
+              "received": 9,
+              "complete": 0,
+              "matched": 0,
+              "rejections": {
+                "stale_market_timestamp": 9
+              }
             }
           }
         }
