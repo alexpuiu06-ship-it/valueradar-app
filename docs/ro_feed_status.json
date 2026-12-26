@@ -14,23 +14,32 @@
     {
       "league": "Premier League",
       "status": "incomplete_quote_validation",
-      "received_at": "2026-12-25T14:13:52.418636+00:00",
-      "analysis_generated_at": "2026-12-25T14:13:35.988774+00:00",
+      "received_at": "2026-12-26T13:39:02.693254+00:00",
+      "analysis_generated_at": "2026-12-26T13:38:42.209882+00:00",
       "requested_max_delivery_age_seconds": 120,
       "quality": {
-        "events_received": 20,
+        "events_received": 21,
         "books_received": {
           "superbet_ro": 20,
           "netbet_ro": 20
         },
         "complete_recent_markets": {
-          "netbet_ro": 20
+          "superbet_ro": 19
         },
         "matched_current_model_markets": {
-          "netbet_ro": 20
+          "superbet_ro": 19
         },
         "book_diagnostics": {
           "superbet_ro": {
+            "status": "matched_current_model",
+            "received_blocks": 20,
+            "complete_recent_markets": 19,
+            "matched_current_model_markets": 19,
+            "rejection_counts": {
+              "stale_market_timestamp": 1
+            }
+          },
+          "netbet_ro": {
             "status": "received_but_rejected",
             "received_blocks": 20,
             "complete_recent_markets": 0,
@@ -38,17 +47,10 @@
             "rejection_counts": {
               "stale_market_timestamp": 20
             }
-          },
-          "netbet_ro": {
-            "status": "matched_current_model",
-            "received_blocks": 20,
-            "complete_recent_markets": 20,
-            "matched_current_model_markets": 20,
-            "rejection_counts": {}
           }
         },
         "rejection_counts": {
-          "stale_market_timestamp": 20
+          "stale_market_timestamp": 21
         },
         "book_status_scope": "Presence in this filtered response only; absence does not establish provider coverage or account entitlement."
       },
@@ -61,8 +63,8 @@
     {
       "league": "La Liga",
       "status": "incomplete_quote_validation",
-      "received_at": "2026-12-25T14:13:52.574632+00:00",
-      "analysis_generated_at": "2026-12-25T14:13:35.988774+00:00",
+      "received_at": "2026-12-26T13:39:02.804503+00:00",
+      "analysis_generated_at": "2026-12-26T13:38:42.209882+00:00",
       "requested_max_delivery_age_seconds": 120,
       "quality": {
         "events_received": 0,
@@ -100,8 +102,8 @@
     {
       "league": "Serie A",
       "status": "incomplete_quote_validation",
-      "received_at": "2026-12-25T14:13:52.714954+00:00",
-      "analysis_generated_at": "2026-12-25T14:13:35.988774+00:00",
+      "received_at": "2026-12-26T13:39:02.919945+00:00",
+      "analysis_generated_at": "2026-12-26T13:38:42.209882+00:00",
       "requested_max_delivery_age_seconds": 120,
       "quality": {
         "events_received": 0,
@@ -139,17 +141,21 @@
     {
       "league": "Bundesliga",
       "status": "incomplete_quote_validation",
-      "received_at": "2026-12-25T14:13:52.873222+00:00",
-      "analysis_generated_at": "2026-12-25T14:13:35.988774+00:00",
+      "received_at": "2026-12-26T13:39:03.136830+00:00",
+      "analysis_generated_at": "2026-12-26T13:38:42.209882+00:00",
       "requested_max_delivery_age_seconds": 120,
       "quality": {
-        "events_received": 16,
+        "events_received": 18,
         "books_received": {
           "superbet_ro": 0,
-          "netbet_ro": 16
+          "netbet_ro": 18
         },
-        "complete_recent_markets": {},
-        "matched_current_model_markets": {},
+        "complete_recent_markets": {
+          "netbet_ro": 6
+        },
+        "matched_current_model_markets": {
+          "netbet_ro": 6
+        },
         "book_diagnostics": {
           "superbet_ro": {
             "status": "absent",
@@ -159,17 +165,17 @@
             "rejection_counts": {}
           },
           "netbet_ro": {
-            "status": "received_but_rejected",
-            "received_blocks": 16,
-            "complete_recent_markets": 0,
-            "matched_current_model_markets": 0,
+            "status": "matched_current_model",
+            "received_blocks": 18,
+            "complete_recent_markets": 6,
+            "matched_current_model_markets": 6,
             "rejection_counts": {
-              "stale_market_timestamp": 16
+              "unsupported_selection_identity": 12
             }
           }
         },
         "rejection_counts": {
-          "stale_market_timestamp": 16
+          "unsupported_selection_identity": 12
         },
         "book_status_scope": "Presence in this filtered response only; absence does not establish provider coverage or account entitlement."
       },
@@ -182,8 +188,8 @@
     {
       "league": "Ligue 1",
       "status": "incomplete_quote_validation",
-      "received_at": "2026-12-25T14:13:53.019873+00:00",
-      "analysis_generated_at": "2026-12-25T14:13:35.988774+00:00",
+      "received_at": "2026-12-26T13:39:03.332926+00:00",
+      "analysis_generated_at": "2026-12-26T13:38:42.209882+00:00",
       "requested_max_delivery_age_seconds": 120,
       "quality": {
         "events_received": 0,
@@ -219,5 +225,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-25T14:13:53.022810+00:00"
+  "generated_at": "2026-12-26T13:39:03.336678+00:00"
 }
