@@ -76835,7 +76835,7 @@
     "home": "Aston Villa",
     "away": "Leeds",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T12:30:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -76844,7 +76844,31 @@
     "line": 4.5,
     "p_over": 0.45063,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_total": 5.0,
+    "actual_over": 1,
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 3.0,
+      "actual_away": 2.0,
+      "result_sha256": "630a9a5cb0c73f4e8edd1ccd29b48b263af03067df23b6f81fcbc0ef3ece3efc",
+      "source_kickoff_utc": "2026-12-26T12:30:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -76852,7 +76876,7 @@
     "home": "Aston Villa",
     "away": "Leeds",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T12:30:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -76861,7 +76885,31 @@
     "line": 9.5,
     "p_over": 0.4172,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_total": 10.0,
+    "actual_over": 1,
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 5.0,
+      "actual_away": 5.0,
+      "result_sha256": "0735f35108db7934bf53ef7ca1dbf4ea3dfdefcb1b74c72d970c4e97a73440cc",
+      "source_kickoff_utc": "2026-12-26T12:30:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -76869,7 +76917,7 @@
     "home": "Aston Villa",
     "away": "Leeds",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T12:30:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -76878,7 +76926,31 @@
     "line": 2.5,
     "p_over": 0.50003,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_total": 2.0,
+    "actual_over": 0,
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 2.0,
+      "actual_away": 0.0,
+      "result_sha256": "dfe3d20fb3ff546f307cece92b4c48ae9ec4e601505684ba3fed35c19930b336",
+      "source_kickoff_utc": "2026-12-26T12:30:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -76886,7 +76958,7 @@
     "home": "Aston Villa",
     "away": "Leeds",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T12:30:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -76895,7 +76967,31 @@
     "line": 23.5,
     "p_over": 0.62078,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_total": 22.0,
+    "actual_over": 0,
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 9.0,
+      "actual_away": 13.0,
+      "result_sha256": "0e19c618e0b0558759bd0c3cdfc91ac6327f35f15f0c5e9ed63891d7d2444632",
+      "source_kickoff_utc": "2026-12-26T12:30:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -76903,7 +76999,7 @@
     "home": "Aston Villa",
     "away": "Leeds",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T12:30:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -76915,7 +77011,30 @@
       "away": 0.30282
     },
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_outcome": "home",
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 2.0,
+      "actual_away": 0.0,
+      "result_sha256": "dd5f12657136a3cda025395ac476f66591ba512f0a79a7efd40fa70ec92cf189",
+      "source_kickoff_utc": "2026-12-26T12:30:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -76923,7 +77042,7 @@
     "home": "Everton",
     "away": "Sunderland",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T15:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -76932,7 +77051,31 @@
     "line": 4.5,
     "p_over": 0.36893,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_total": 5.0,
+    "actual_over": 1,
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 3.0,
+      "actual_away": 2.0,
+      "result_sha256": "b47300b3b54b1589c20859e30cbf4fa0f072d53bd25d985cd21a4b07320236df",
+      "source_kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -76940,7 +77083,7 @@
     "home": "Everton",
     "away": "Sunderland",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T15:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -76949,7 +77092,31 @@
     "line": 9.5,
     "p_over": 0.40922,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_total": 15.0,
+    "actual_over": 1,
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 11.0,
+      "actual_away": 4.0,
+      "result_sha256": "9a443531cd6addb498cccfab0d4064f0ab005bbe9924b8344b3b551c52de8170",
+      "source_kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -76957,7 +77124,7 @@
     "home": "Everton",
     "away": "Sunderland",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T15:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -76966,7 +77133,31 @@
     "line": 2.5,
     "p_over": 0.52721,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_total": 2.0,
+    "actual_over": 0,
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 0.0,
+      "actual_away": 2.0,
+      "result_sha256": "978714a00f31ee0d9eb987b9085db7041d054fc0dd610331e4773c36b7e7aa02",
+      "source_kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -76974,7 +77165,7 @@
     "home": "Everton",
     "away": "Sunderland",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T15:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -76983,7 +77174,31 @@
     "line": 23.5,
     "p_over": 0.48221,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_total": 18.0,
+    "actual_over": 0,
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 10.0,
+      "actual_away": 8.0,
+      "result_sha256": "6581ea708be18ae996a0cf997c900b7e5b3af9180fb81f72727372c67e1b8e12",
+      "source_kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -76991,7 +77206,7 @@
     "home": "Everton",
     "away": "Sunderland",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T15:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -77003,7 +77218,30 @@
       "away": 0.28295
     },
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_outcome": "away",
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 0.0,
+      "actual_away": 2.0,
+      "result_sha256": "8f82a4698a2df1760426ac8bfe95fbb6f372faf5b44293a5868d281dba6b2f7b",
+      "source_kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -77011,7 +77249,7 @@
     "home": "Fulham",
     "away": "Brighton",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T15:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -77020,7 +77258,31 @@
     "line": 4.5,
     "p_over": 0.31889,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_total": 6.0,
+    "actual_over": 1,
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 3.0,
+      "actual_away": 3.0,
+      "result_sha256": "70b42df36f59e0d6d42ce938bb7c72fc128da468f418821d7058f4d3956417a1",
+      "source_kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -77028,7 +77290,7 @@
     "home": "Fulham",
     "away": "Brighton",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T15:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -77037,7 +77299,31 @@
     "line": 9.5,
     "p_over": 0.48647,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_total": 15.0,
+    "actual_over": 1,
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 4.0,
+      "actual_away": 11.0,
+      "result_sha256": "d197cab6134c76928daa202379a3bf61c3c954ebc44adaef683dfdb10b153ebc",
+      "source_kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -77045,7 +77331,7 @@
     "home": "Fulham",
     "away": "Brighton",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T15:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -77054,7 +77340,31 @@
     "line": 2.5,
     "p_over": 0.52344,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_total": 4.0,
+    "actual_over": 1,
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 0.0,
+      "actual_away": 4.0,
+      "result_sha256": "92c55c55b8807ce4f2301763800794136934d031b301ff0eb1d4e692ecd977cb",
+      "source_kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -77062,7 +77372,7 @@
     "home": "Fulham",
     "away": "Brighton",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T15:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -77071,7 +77381,31 @@
     "line": 23.5,
     "p_over": 0.3927,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_total": 25.0,
+    "actual_over": 1,
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 7.0,
+      "actual_away": 18.0,
+      "result_sha256": "dae9a8fe4067c97c4773c0b6e2271b977f99cb71faad0454866774bfdfeae493",
+      "source_kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -77079,7 +77413,7 @@
     "home": "Fulham",
     "away": "Brighton",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T15:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -77091,7 +77425,30 @@
       "away": 0.33814
     },
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_outcome": "away",
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 0.0,
+      "actual_away": 4.0,
+      "result_sha256": "dfe5a20afc1a7f07a3c80e156211779c7d20226050ffa1e01ac43e14e6ff09ce",
+      "source_kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -77099,7 +77456,7 @@
     "home": "Hull",
     "away": "Liverpool",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T17:30:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -77108,7 +77465,31 @@
     "line": 4.5,
     "p_over": 0.41439,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_total": 4.0,
+    "actual_over": 0,
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 3.0,
+      "actual_away": 1.0,
+      "result_sha256": "f940a1e7e7d58e445e35786ed777bdc578338672568dda77279e3fb178855284",
+      "source_kickoff_utc": "2026-12-26T17:30:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -77116,7 +77497,7 @@
     "home": "Hull",
     "away": "Liverpool",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T17:30:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -77125,7 +77506,31 @@
     "line": 9.5,
     "p_over": 0.46295,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_total": 10.0,
+    "actual_over": 1,
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 2.0,
+      "actual_away": 8.0,
+      "result_sha256": "ea3155d473fb3c2d5800eacefd09d871f3d447148abc838c577121795a019bb6",
+      "source_kickoff_utc": "2026-12-26T17:30:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -77133,7 +77538,7 @@
     "home": "Hull",
     "away": "Liverpool",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T17:30:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -77142,7 +77547,31 @@
     "line": 2.5,
     "p_over": 0.53126,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_total": 2.0,
+    "actual_over": 0,
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 1.0,
+      "actual_away": 1.0,
+      "result_sha256": "3e2146d24ba92ed025eb0f3a6d21f8ae845fb1d49e0a5ce1e5b648293c999152",
+      "source_kickoff_utc": "2026-12-26T17:30:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -77150,7 +77579,7 @@
     "home": "Hull",
     "away": "Liverpool",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T17:30:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -77159,7 +77588,31 @@
     "line": 23.5,
     "p_over": 0.44807,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_total": 18.0,
+    "actual_over": 0,
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 8.0,
+      "actual_away": 10.0,
+      "result_sha256": "1d0955c39a541c95f738af94f6706f6641e2916135b69c56f277a9c2900f3da0",
+      "source_kickoff_utc": "2026-12-26T17:30:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -77167,7 +77620,7 @@
     "home": "Hull",
     "away": "Liverpool",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T17:30:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -77179,7 +77632,30 @@
       "away": 0.32948
     },
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_outcome": "draw",
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 1.0,
+      "actual_away": 1.0,
+      "result_sha256": "5ab38baa3623868f5b49fc001d90ef23e7af37ebc04f381061828ff2a4183e72",
+      "source_kickoff_utc": "2026-12-26T17:30:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -77187,7 +77663,7 @@
     "home": "Ipswich",
     "away": "Brentford",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T15:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -77196,7 +77672,31 @@
     "line": 4.5,
     "p_over": 0.41185,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_total": 1.0,
+    "actual_over": 0,
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 1.0,
+      "actual_away": 0.0,
+      "result_sha256": "7342672727022213f934271f5b94e18d581abb124e194510ad661c8639d07a58",
+      "source_kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -77204,7 +77704,7 @@
     "home": "Ipswich",
     "away": "Brentford",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T15:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -77213,7 +77713,31 @@
     "line": 9.5,
     "p_over": 0.3986,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_total": 5.0,
+    "actual_over": 0,
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 2.0,
+      "actual_away": 3.0,
+      "result_sha256": "de43e1df536d4f9da281538c04bcefb8291f282e89e2008bc79e60e39bfec43c",
+      "source_kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -77221,7 +77745,7 @@
     "home": "Ipswich",
     "away": "Brentford",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T15:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -77230,7 +77754,31 @@
     "line": 2.5,
     "p_over": 0.51616,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_total": 0.0,
+    "actual_over": 0,
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 0.0,
+      "actual_away": 0.0,
+      "result_sha256": "8a4f0c41e7d9cb68de4022d5799e5e8aa6abc6c2dce933aff36fc5473ee47889",
+      "source_kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -77238,7 +77786,7 @@
     "home": "Ipswich",
     "away": "Brentford",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T15:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -77247,7 +77795,31 @@
     "line": 23.5,
     "p_over": 0.43915,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_total": 24.0,
+    "actual_over": 1,
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 10.0,
+      "actual_away": 14.0,
+      "result_sha256": "2aff59e35bbab05c81418fd26bce4d979477a688d3d7d7d1c8587cb5d0018b54",
+      "source_kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -77255,7 +77827,7 @@
     "home": "Ipswich",
     "away": "Brentford",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T15:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -77267,7 +77839,30 @@
       "away": 0.34258
     },
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_outcome": "draw",
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 0.0,
+      "actual_away": 0.0,
+      "result_sha256": "2b8b26dd3c7a448aa6037d4bfb59c41ebba9098706bc5253d8c99bd01c4c3adf",
+      "source_kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -77275,7 +77870,7 @@
     "home": "Newcastle",
     "away": "Man City",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T20:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -77284,7 +77879,31 @@
     "line": 4.5,
     "p_over": 0.4832,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_total": 1.0,
+    "actual_over": 0,
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 0.0,
+      "actual_away": 1.0,
+      "result_sha256": "6100c8b5d2fa3b590f242ce638af8cb8c5eb0626cdf0d0f71a87497a6352a8dc",
+      "source_kickoff_utc": "2026-12-26T20:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -77292,7 +77911,7 @@
     "home": "Newcastle",
     "away": "Man City",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T20:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -77301,7 +77920,31 @@
     "line": 9.5,
     "p_over": 0.49262,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_total": 10.0,
+    "actual_over": 1,
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 6.0,
+      "actual_away": 4.0,
+      "result_sha256": "076a406710c06a3d4bd24964de7897545728b3c3fde226d63ea9a21cb481290c",
+      "source_kickoff_utc": "2026-12-26T20:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -77309,7 +77952,7 @@
     "home": "Newcastle",
     "away": "Man City",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T20:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -77318,7 +77961,31 @@
     "line": 2.5,
     "p_over": 0.5599,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_total": 3.0,
+    "actual_over": 1,
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 1.0,
+      "actual_away": 2.0,
+      "result_sha256": "7a64ca24c724445d34ab38235525eec3c0eda35643b26fec1a025e50b79ea1a6",
+      "source_kickoff_utc": "2026-12-26T20:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -77326,7 +77993,7 @@
     "home": "Newcastle",
     "away": "Man City",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T20:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -77335,7 +78002,31 @@
     "line": 23.5,
     "p_over": 0.57278,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_total": 29.0,
+    "actual_over": 1,
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 14.0,
+      "actual_away": 15.0,
+      "result_sha256": "a56e94759c48ccfb1226a69a8508ce8197ac883d7a59a5e4c897503e97e7094f",
+      "source_kickoff_utc": "2026-12-26T20:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -77343,7 +78034,7 @@
     "home": "Newcastle",
     "away": "Man City",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T20:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -77355,7 +78046,30 @@
       "away": 0.37302
     },
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_outcome": "away",
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 1.0,
+      "actual_away": 2.0,
+      "result_sha256": "59d745983040b3e38d748dbfd928e091e31ad550b358e4aac07f31db7744cc29",
+      "source_kickoff_utc": "2026-12-26T20:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -77363,7 +78077,7 @@
     "home": "Spurs",
     "away": "Bournemouth",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T15:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -77372,7 +78086,31 @@
     "line": 4.5,
     "p_over": 0.36999,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_total": 4.0,
+    "actual_over": 0,
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 2.0,
+      "actual_away": 2.0,
+      "result_sha256": "f58ab477f4f59fecfd9a4bc5dab758c558f30d92cc277c3e925f6736266e0db8",
+      "source_kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -77380,7 +78118,7 @@
     "home": "Spurs",
     "away": "Bournemouth",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T15:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -77389,7 +78127,31 @@
     "line": 9.5,
     "p_over": 0.5492,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_total": 9.0,
+    "actual_over": 0,
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 5.0,
+      "actual_away": 4.0,
+      "result_sha256": "647692c722a1f47dc6339acbcadc51015cf11da8bd5a29b46203e25f71878a90",
+      "source_kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -77397,7 +78159,7 @@
     "home": "Spurs",
     "away": "Bournemouth",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T15:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -77406,7 +78168,31 @@
     "line": 2.5,
     "p_over": 0.56314,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_total": 1.0,
+    "actual_over": 0,
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 1.0,
+      "actual_away": 0.0,
+      "result_sha256": "b0ac9fa037f04416b2216121d15bc12283d78021659da25bb81316c3203dcbc2",
+      "source_kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -77414,7 +78200,7 @@
     "home": "Spurs",
     "away": "Bournemouth",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T15:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -77423,7 +78209,31 @@
     "line": 23.5,
     "p_over": 0.55775,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_total": 30.0,
+    "actual_over": 1,
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 18.0,
+      "actual_away": 12.0,
+      "result_sha256": "d5d8eaa7ec45f3524c226a1acd32bd40eaf0f05156b9ca73beadee718498364e",
+      "source_kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -77431,7 +78241,7 @@
     "home": "Spurs",
     "away": "Bournemouth",
     "created_at": "2026-11-26T00:31:47.523603+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2026-12-26T15:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -77443,7 +78253,30 @@
       "away": 0.3486
     },
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2026-12-26"
+    "historical_cutoff_exclusive": "2026-12-26",
+    "actual_outcome": "home",
+    "settled_at": "2026-12-27T06:00:43.567233+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2026-12-27T06:00:43.567233+00:00",
+      "actual_home": 1.0,
+      "actual_away": 0.0,
+      "result_sha256": "ea5e85b5d758ef82bdd7ea08782d2270b094b071dd72eede1f2e61264c37fb40",
+      "source_kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "8c5c448be7b6293fac7d21d63517415bb91e7150a51ab10571d3287a1a02c5df",
+          "fetched_at": "2026-12-27T06:00:40.940452+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
