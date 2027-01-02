@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "PropLine",
-  "generated_at": "2027-01-02T06:47:39.727870+00:00",
+  "generated_at": "2027-01-02T13:59:49.429750+00:00",
   "retention_days": 90,
   "max_records": 512,
   "records": [
@@ -6760,6 +6760,131 @@
               "complete": 0,
               "matched": 0,
               "rejections": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "observed_at": "2027-01-02T13:59:49.177853+00:00",
+      "day_ro": "2027-01-02",
+      "max_quote_age_seconds": 120,
+      "authenticated_requests": 5,
+      "leagues": [
+        {
+          "league": "Premier League",
+          "status": "incomplete_quote_validation",
+          "received_at": "2027-01-02T13:59:46.881197+00:00",
+          "delivery_filter_seconds": 120,
+          "error": null,
+          "books": {
+            "superbet_ro": {
+              "received": 10,
+              "complete": 10,
+              "matched": 10,
+              "rejections": {}
+            },
+            "netbet_ro": {
+              "received": 0,
+              "complete": 0,
+              "matched": 0,
+              "rejections": {}
+            }
+          }
+        },
+        {
+          "league": "La Liga",
+          "status": "incomplete_quote_validation",
+          "received_at": "2027-01-02T13:59:47.203498+00:00",
+          "delivery_filter_seconds": 120,
+          "error": null,
+          "books": {
+            "superbet_ro": {
+              "received": 11,
+              "complete": 0,
+              "matched": 0,
+              "rejections": {
+                "stale_market_timestamp": 11
+              }
+            },
+            "netbet_ro": {
+              "received": 19,
+              "complete": 15,
+              "matched": 14,
+              "rejections": {
+                "unsupported_selection_identity": 4,
+                "fixture_identity_or_kickoff_not_matched": 1
+              }
+            }
+          }
+        },
+        {
+          "league": "Serie A",
+          "status": "incomplete_quote_validation",
+          "received_at": "2027-01-02T13:59:47.549914+00:00",
+          "delivery_filter_seconds": 120,
+          "error": null,
+          "books": {
+            "superbet_ro": {
+              "received": 5,
+              "complete": 4,
+              "matched": 4,
+              "rejections": {
+                "unsupported_selection_identity": 1
+              }
+            },
+            "netbet_ro": {
+              "received": 18,
+              "complete": 0,
+              "matched": 0,
+              "rejections": {
+                "not_explicitly_pre_match_football": 1,
+                "stale_market_timestamp": 17
+              }
+            }
+          }
+        },
+        {
+          "league": "Bundesliga",
+          "status": "incomplete_quote_validation",
+          "received_at": "2027-01-02T13:59:48.216950+00:00",
+          "delivery_filter_seconds": 120,
+          "error": null,
+          "books": {
+            "superbet_ro": {
+              "received": 0,
+              "complete": 0,
+              "matched": 0,
+              "rejections": {}
+            },
+            "netbet_ro": {
+              "received": 0,
+              "complete": 0,
+              "matched": 0,
+              "rejections": {}
+            }
+          }
+        },
+        {
+          "league": "Ligue 1",
+          "status": "incomplete_quote_validation",
+          "received_at": "2027-01-02T13:59:49.171944+00:00",
+          "delivery_filter_seconds": 120,
+          "error": null,
+          "books": {
+            "superbet_ro": {
+              "received": 5,
+              "complete": 5,
+              "matched": 5,
+              "rejections": {}
+            },
+            "netbet_ro": {
+              "received": 18,
+              "complete": 0,
+              "matched": 0,
+              "rejections": {
+                "stale_market_timestamp": 18
+              }
             }
           }
         }
