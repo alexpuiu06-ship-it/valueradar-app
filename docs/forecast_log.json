@@ -81480,7 +81480,7 @@
     "home": "Leeds",
     "away": "Everton",
     "created_at": "2026-12-02T03:25:37.118394+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2027-01-01T20:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -81489,7 +81489,31 @@
     "line": 4.5,
     "p_over": 0.34795,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2027-01-01"
+    "historical_cutoff_exclusive": "2027-01-01",
+    "actual_total": 4.0,
+    "actual_over": 0,
+    "settled_at": "2027-01-02T06:47:19.081481+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2027-01-02T06:47:19.081481+00:00",
+      "actual_home": 1.0,
+      "actual_away": 3.0,
+      "result_sha256": "521fbba1609ce65fcba4b7c12a88746960c1c62343db6a90cb5e71b9a5a9b8c6",
+      "source_kickoff_utc": "2027-01-01T20:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "165cc46d209ae7f2b608a63ab64caa8b3772ed2b873769db59173ad01d5e0aae",
+          "fetched_at": "2027-01-02T06:47:14.089753+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -81497,7 +81521,7 @@
     "home": "Leeds",
     "away": "Everton",
     "created_at": "2026-12-02T03:25:37.118394+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2027-01-01T20:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -81506,7 +81530,31 @@
     "line": 9.5,
     "p_over": 0.53148,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2027-01-01"
+    "historical_cutoff_exclusive": "2027-01-01",
+    "actual_total": 10.0,
+    "actual_over": 1,
+    "settled_at": "2027-01-02T06:47:19.081481+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2027-01-02T06:47:19.081481+00:00",
+      "actual_home": 9.0,
+      "actual_away": 1.0,
+      "result_sha256": "61a2deb7c95a21d8690c6fbd2f3ee9b5c2bbcbac1ae5694ceee762f6c165315c",
+      "source_kickoff_utc": "2027-01-01T20:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "165cc46d209ae7f2b608a63ab64caa8b3772ed2b873769db59173ad01d5e0aae",
+          "fetched_at": "2027-01-02T06:47:14.089753+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -81514,7 +81562,7 @@
     "home": "Leeds",
     "away": "Everton",
     "created_at": "2026-12-02T03:25:37.118394+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2027-01-01T20:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -81523,7 +81571,31 @@
     "line": 2.5,
     "p_over": 0.45866,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2027-01-01"
+    "historical_cutoff_exclusive": "2027-01-01",
+    "actual_total": 4.0,
+    "actual_over": 1,
+    "settled_at": "2027-01-02T06:47:19.081481+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2027-01-02T06:47:19.081481+00:00",
+      "actual_home": 3.0,
+      "actual_away": 1.0,
+      "result_sha256": "b12c41cb5ea4a400b7e37fddba034fe9ae52c84032eb1ec64aef58d997e35e8d",
+      "source_kickoff_utc": "2027-01-01T20:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "165cc46d209ae7f2b608a63ab64caa8b3772ed2b873769db59173ad01d5e0aae",
+          "fetched_at": "2027-01-02T06:47:14.089753+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -81531,7 +81603,7 @@
     "home": "Leeds",
     "away": "Everton",
     "created_at": "2026-12-02T03:25:37.118394+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2027-01-01T20:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -81540,7 +81612,31 @@
     "line": 23.5,
     "p_over": 0.44062,
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2027-01-01"
+    "historical_cutoff_exclusive": "2027-01-01",
+    "actual_total": 15.0,
+    "actual_over": 0,
+    "settled_at": "2027-01-02T06:47:19.081481+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2027-01-02T06:47:19.081481+00:00",
+      "actual_home": 8.0,
+      "actual_away": 7.0,
+      "result_sha256": "c5a4ced34ae8c7faf1f3dbf43b80456aab26782afe7253708212a68d7e2ff6e5",
+      "source_kickoff_utc": "2027-01-01T20:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "165cc46d209ae7f2b608a63ab64caa8b3772ed2b873769db59173ad01d5e0aae",
+          "fetched_at": "2027-01-02T06:47:14.089753+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Premier League",
@@ -81548,7 +81644,7 @@
     "home": "Leeds",
     "away": "Everton",
     "created_at": "2026-12-02T03:25:37.118394+00:00",
-    "settled": false,
+    "settled": true,
     "kickoff_utc": "2027-01-01T20:00:00+00:00",
     "forecast_schema_version": 2,
     "pipeline_version": "validated_identity_v2",
@@ -81560,7 +81656,30 @@
       "away": 0.25305
     },
     "method_version": "weighted_opponent_model_v1",
-    "historical_cutoff_exclusive": "2027-01-01"
+    "historical_cutoff_exclusive": "2027-01-01",
+    "actual_outcome": "home",
+    "settled_at": "2027-01-02T06:47:19.081481+00:00",
+    "settlement_evidence": {
+      "schema_version": 2,
+      "kind": "observed_public_result_not_operator_verification",
+      "observed_at": "2027-01-02T06:47:19.081481+00:00",
+      "actual_home": 3.0,
+      "actual_away": 1.0,
+      "result_sha256": "6956cc8f7e12ede64f43f37159ac2a1eddc245a06911062b841db339b8f94a3e",
+      "source_kickoff_utc": "2027-01-01T20:00:00+00:00",
+      "source_ids": [
+        "open-matchday:2026-27"
+      ],
+      "source_snapshots": [
+        {
+          "league": "Premier League",
+          "kind": "results",
+          "source_id": "open-matchday:2026-27",
+          "content_sha256": "165cc46d209ae7f2b608a63ab64caa8b3772ed2b873769db59173ad01d5e0aae",
+          "fetched_at": "2027-01-02T06:47:14.089753+00:00"
+        }
+      ]
+    }
   },
   {
     "league": "Ligue 1",
@@ -104177,5 +104296,93 @@
     },
     "method_version": "weighted_opponent_model_v1",
     "historical_cutoff_exclusive": "2027-01-31"
+  },
+  {
+    "league": "Premier League",
+    "date": "2027-02-01",
+    "home": "Brentford",
+    "away": "Man Utd",
+    "created_at": "2027-01-02T06:47:19.081481+00:00",
+    "settled": false,
+    "kickoff_utc": "2027-02-01T20:00:00+00:00",
+    "forecast_schema_version": 2,
+    "pipeline_version": "validated_identity_v2",
+    "calibration_status": "unvalidated",
+    "market": "yellow",
+    "line": 4.5,
+    "p_over": 0.33983,
+    "method_version": "weighted_opponent_model_v1",
+    "historical_cutoff_exclusive": "2027-02-01"
+  },
+  {
+    "league": "Premier League",
+    "date": "2027-02-01",
+    "home": "Brentford",
+    "away": "Man Utd",
+    "created_at": "2027-01-02T06:47:19.081481+00:00",
+    "settled": false,
+    "kickoff_utc": "2027-02-01T20:00:00+00:00",
+    "forecast_schema_version": 2,
+    "pipeline_version": "validated_identity_v2",
+    "calibration_status": "unvalidated",
+    "market": "corners",
+    "line": 9.5,
+    "p_over": 0.54527,
+    "method_version": "weighted_opponent_model_v1",
+    "historical_cutoff_exclusive": "2027-02-01"
+  },
+  {
+    "league": "Premier League",
+    "date": "2027-02-01",
+    "home": "Brentford",
+    "away": "Man Utd",
+    "created_at": "2027-01-02T06:47:19.081481+00:00",
+    "settled": false,
+    "kickoff_utc": "2027-02-01T20:00:00+00:00",
+    "forecast_schema_version": 2,
+    "pipeline_version": "validated_identity_v2",
+    "calibration_status": "unvalidated",
+    "market": "goals",
+    "line": 2.5,
+    "p_over": 0.55442,
+    "method_version": "weighted_opponent_model_v1",
+    "historical_cutoff_exclusive": "2027-02-01"
+  },
+  {
+    "league": "Premier League",
+    "date": "2027-02-01",
+    "home": "Brentford",
+    "away": "Man Utd",
+    "created_at": "2027-01-02T06:47:19.081481+00:00",
+    "settled": false,
+    "kickoff_utc": "2027-02-01T20:00:00+00:00",
+    "forecast_schema_version": 2,
+    "pipeline_version": "validated_identity_v2",
+    "calibration_status": "unvalidated",
+    "market": "fouls",
+    "line": 23.5,
+    "p_over": 0.41592,
+    "method_version": "weighted_opponent_model_v1",
+    "historical_cutoff_exclusive": "2027-02-01"
+  },
+  {
+    "league": "Premier League",
+    "date": "2027-02-01",
+    "home": "Brentford",
+    "away": "Man Utd",
+    "created_at": "2027-01-02T06:47:19.081481+00:00",
+    "settled": false,
+    "kickoff_utc": "2027-02-01T20:00:00+00:00",
+    "forecast_schema_version": 2,
+    "pipeline_version": "validated_identity_v2",
+    "calibration_status": "unvalidated",
+    "market": "h2h",
+    "probabilities": {
+      "home": 0.47945,
+      "draw": 0.24078,
+      "away": 0.27977
+    },
+    "method_version": "weighted_opponent_model_v1",
+    "historical_cutoff_exclusive": "2027-02-01"
   }
 ]
